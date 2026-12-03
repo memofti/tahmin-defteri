@@ -1,1139 +1,1408 @@
 {
- "calisti": "2026-12-02T17:39:44.443Z",
- "tsi": "2026-12-02 20:39",
+ "calisti": "2026-12-03T09:31:32.720Z",
+ "tsi": "2026-12-03 12:31",
  "erkenOrneklem": false,
  "kaynaklar": {
+  "soccerbase 2026-12-03": "ACILDI",
   "soccerbase 2026-12-02": "ACILDI",
-  "soccerbase 2026-12-01": "ACILDI",
   "betexplorer": "ACILDI (2. denemede)",
   "olbg": "ACILDI"
  },
- "taranmisGun": 162,
- "yeniSkor": 0,
- "toplamSkor": 11998,
- "oranMacSayisi": 43,
- "gencMacAyiklandi": 1,
+ "taranmisGun": 163,
+ "yeniSkor": 54,
+ "toplamSkor": 12052,
+ "oranMacSayisi": 73,
+ "gencMacAyiklandi": 3,
  "kalabalikSayisi": 20,
  "modelliLig": 93,
  "modelliTakim": 1965,
- "genelTablo": "11998 mac",
- "bultenSayisi": 38,
- "tahminSayisi": 8,
- "elenenSayisi": 12,
+ "genelTablo": "12052 mac",
+ "bultenSayisi": 69,
+ "tahminSayisi": 2,
+ "elenenSayisi": 18,
  "bulten": [
   {
-   "macId": "vuEM1adT",
-   "saat": "20:30",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Ceuta",
-   "deplasman": "Cadiz CF",
+   "macId": "Ct6gaCQh",
+   "saat": "13:00",
+   "lig": "AFC Champions League 2",
+   "ulke": "Asia",
+   "ev": "Adelaide United",
+   "deplasman": "Pathum United",
    "oran": {
-    "ev": 2.1,
-    "beraberlik": 3.33,
-    "deplasman": 3.35
+    "ev": 1.81,
+    "beraberlik": 3.8,
+    "deplasman": 3.65
    },
-   "marj": 7.5,
-   "basladi": true,
-   "ima": {
-    "ev": 0.44296861039966645,
-    "beraberlik": 0.27934957412591577,
-    "deplasman": 0.2776818154744178
-   }
-  },
-  {
-   "macId": "n7bsCzTp",
-   "saat": "20:45",
-   "lig": "KNVB Beker",
-   "ulke": "Netherlands",
-   "ev": "Heerenveen",
-   "deplasman": "De Treffers",
-   "oran": {
-    "ev": 1.18,
-    "beraberlik": 7.38,
-    "deplasman": 9.92
-   },
-   "marj": 8.38,
+   "marj": 8.96,
    "basladi": false,
    "ima": {
-    "ev": 0.7819566861346926,
-    "beraberlik": 0.12502830482912428,
-    "deplasman": 0.09301500903618319
+    "ev": 0.5070463726260761,
+    "beraberlik": 0.24151419327715729,
+    "deplasman": 0.2514394340967665
    }
   },
   {
-   "macId": "SYXHE5ln",
-   "saat": "21:00",
-   "lig": "LaLiga",
-   "ulke": "Spain",
-   "ev": "Real Sociedad",
-   "deplasman": "Real Madrid",
+   "macId": "nNCMkagd",
+   "saat": "13:00",
+   "lig": "AFC Champions League 2",
+   "ulke": "Asia",
+   "ev": "Lion City",
+   "deplasman": "Tai Po",
    "oran": {
-    "ev": 6.11,
-    "beraberlik": 5.51,
-    "deplasman": 1.4
+    "ev": 1.04,
+    "beraberlik": 12,
+    "deplasman": 29
    },
-   "marj": 5.94,
+   "marj": 7.94,
    "basladi": false,
    "ima": {
-    "ev": 0.15448360939718545,
-    "beraberlik": 0.17130578101938354,
-    "deplasman": 0.6742106095834309
+    "ev": 0.8908457915216056,
+    "beraberlik": 0.07720663526520583,
+    "deplasman": 0.03194757321318861
    }
   },
   {
-   "macId": "URVtkMCN",
-   "saat": "21:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Portugalete",
-   "deplasman": "Dep. A Coruna",
+   "macId": "Ai2mQuV8",
+   "saat": "13:00",
+   "lig": "AFC Champions League 2",
+   "ulke": "Asia",
+   "ev": "Machida",
+   "deplasman": "Tampines",
    "oran": {
-    "ev": 5.32,
-    "beraberlik": 4.21,
-    "deplasman": 1.55
+    "ev": 1.11,
+    "beraberlik": 8.4,
+    "deplasman": 15
    },
-   "marj": 7.07,
+   "marj": 8.66,
    "basladi": false,
    "ima": {
-    "ev": 0.1755643861636269,
-    "beraberlik": 0.22185333358444068,
-    "deplasman": 0.6025822802519324
+    "ev": 0.8290891863081843,
+    "beraberlik": 0.10955821390501007,
+    "deplasman": 0.06135259978680564
    }
   },
   {
-   "macId": "tUHSzWiD",
-   "saat": "21:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Sant Andreu",
-   "deplasman": "Eibar",
+   "macId": "SjiRIcNr",
+   "saat": "13:00",
+   "lig": "AFC Champions League 2",
+   "ulke": "Asia",
+   "ev": "Shanghai Shenhua",
+   "deplasman": "Svay Rieng",
    "oran": {
-    "ev": 3.25,
+    "ev": 1.57,
+    "beraberlik": 4.3,
+    "deplasman": 4.6
+   },
+   "marj": 8.69,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5860219832311202,
+    "beraberlik": 0.21396616597043228,
+    "deplasman": 0.20001185079844758
+   }
+  },
+  {
+   "macId": "IPDEi8Js",
+   "saat": "13:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Bitlis 1916",
+   "deplasman": "Kasimpasa",
+   "oran": {
+    "ev": 3.95,
+    "beraberlik": 4.37,
+    "deplasman": 1.63
+   },
+   "marj": 9.55,
+   "basladi": false,
+   "ima": {
+    "ev": 0.23109615840067999,
+    "beraberlik": 0.20888554363448192,
+    "deplasman": 0.560018297964838
+   }
+  },
+  {
+   "macId": "vuKJUPm4",
+   "saat": "13:00",
+   "lig": "Persha Liga",
+   "ulke": "Ukraine",
+   "ev": "FC Chernihiv",
+   "deplasman": "Inhulets",
+   "oran": {
+    "ev": 2,
     "beraberlik": 3.5,
-    "deplasman": 2.08
+    "deplasman": 2.95
    },
-   "marj": 7.42,
+   "marj": 12.47,
    "basladi": false,
    "ima": {
-    "ev": 0.28644501278772383,
-    "beraberlik": 0.26598465473145777,
-    "deplasman": 0.4475703324808184
+    "ev": 0.44456404736275573,
+    "beraberlik": 0.25403659849300325,
+    "deplasman": 0.3013993541442411
    }
   },
   {
-   "macId": "vHctwHqo",
-   "saat": "21:00",
-   "lig": "A-Liga Women",
-   "ulke": "Denmark",
-   "ev": "ASA Aarhus W",
-   "deplasman": "FC Copenhagen W",
+   "macId": "ll4xsiIj",
+   "saat": "14:00",
+   "lig": "Polish Cup",
+   "ulke": "Poland",
+   "ev": "Leczna",
+   "deplasman": "Wisla Plock",
    "oran": {
-    "ev": 2.01,
-    "beraberlik": 3.5,
-    "deplasman": 3.15
+    "ev": 2.95,
+    "beraberlik": 3.15,
+    "deplasman": 2.25
    },
-   "marj": 10.07,
+   "marj": 10.09,
    "basladi": false,
    "ima": {
-    "ev": 0.4520017219113216,
-    "beraberlik": 0.2595781317262161,
-    "deplasman": 0.2884201463624623
+    "ev": 0.30791788856304986,
+    "beraberlik": 0.2883675464320626,
+    "deplasman": 0.40371456500488756
    }
   },
   {
-   "macId": "bVmAqTjD",
-   "saat": "21:00",
-   "lig": "League Cup",
+   "macId": "CtdVpy4N",
+   "saat": "14:15",
+   "lig": "Super League",
+   "ulke": "Uzbekistan",
+   "ev": "Bunyodkor",
+   "deplasman": "Qizilqum",
+   "oran": {
+    "ev": 2.36,
+    "beraberlik": 3.25,
+    "deplasman": 2.8
+   },
+   "marj": 8.86,
+   "basladi": false,
+   "ima": {
+    "ev": 0.38925485499187273,
+    "beraberlik": 0.28265891008640603,
+    "deplasman": 0.3280862349217213
+   }
+  },
+  {
+   "macId": "E9Un3IJi",
+   "saat": "14:15",
+   "lig": "Super League",
+   "ulke": "Uzbekistan",
+   "ev": "Din. Samarkand",
+   "deplasman": "Termez Surkhon",
+   "oran": {
+    "ev": 1.64,
+    "beraberlik": 3.8,
+    "deplasman": 4.6
+   },
+   "marj": 9.03,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5592526234962887,
+    "beraberlik": 0.24136165856155614,
+    "deplasman": 0.1993857179421551
+   }
+  },
+  {
+   "macId": "4GhNncZA",
+   "saat": "14:15",
+   "lig": "Super League",
+   "ulke": "Uzbekistan",
+   "ev": "Lok. Tashkent",
+   "deplasman": "Buxoro",
+   "oran": {
+    "ev": 1.5,
+    "beraberlik": 4.2,
+    "deplasman": 5.4
+   },
+   "marj": 8.99,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6116504854368933,
+    "beraberlik": 0.2184466019417476,
+    "deplasman": 0.16990291262135923
+   }
+  },
+  {
+   "macId": "KnPBXOOM",
+   "saat": "14:15",
+   "lig": "Super League",
+   "ulke": "Uzbekistan",
+   "ev": "Navbahor Namangan",
+   "deplasman": "Kokand 1912",
+   "oran": {
+    "ev": 1.26,
+    "beraberlik": 5.2,
+    "deplasman": 9.4
+   },
+   "marj": 9.23,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7265592484689934,
+    "beraberlik": 0.17605089482133301,
+    "deplasman": 0.0973898567096736
+   }
+  },
+  {
+   "macId": "MZXf1dl4",
+   "saat": "14:15",
+   "lig": "Super League",
+   "ulke": "Uzbekistan",
+   "ev": "OKMK",
+   "deplasman": "Andijan",
+   "oran": {
+    "ev": 2.55,
+    "beraberlik": 3.25,
+    "deplasman": 2.55
+   },
+   "marj": 9.2,
+   "basladi": false,
+   "ima": {
+    "ev": 0.35911602209944754,
+    "beraberlik": 0.281767955801105,
+    "deplasman": 0.35911602209944754
+   }
+  },
+  {
+   "macId": "8Cs1uFRp",
+   "saat": "14:15",
+   "lig": "Super League",
+   "ulke": "Uzbekistan",
+   "ev": "Xorazm Urganch",
+   "deplasman": "Nasaf Qarshi",
+   "oran": {
+    "ev": 3.65,
+    "beraberlik": 3.3,
+    "deplasman": 1.95
+   },
+   "marj": 8.98,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2513917374743627,
+    "beraberlik": 0.27805449750952244,
+    "deplasman": 0.47055376501611496
+   }
+  },
+  {
+   "macId": "tYTwpzMs",
+   "saat": "15:15",
+   "lig": "AFC Champions League 2",
+   "ulke": "Asia",
+   "ev": "Kitchee",
+   "deplasman": "Kuching City FC",
+   "oran": {
+    "ev": 2.08,
+    "beraberlik": 3.6,
+    "deplasman": 3.05
+   },
+   "marj": 8.64,
+   "basladi": false,
+   "ima": {
+    "ev": 0.44252780912461714,
+    "beraberlik": 0.25568273416088994,
+    "deplasman": 0.30178945671449303
+   }
+  },
+  {
+   "macId": "vqQXA3Qc",
+   "saat": "15:15",
+   "lig": "AFC Champions League 2",
+   "ulke": "Asia",
+   "ev": "Phnom Penh Crown",
+   "deplasman": "Gangwon",
+   "oran": {
+    "ev": 4.5,
+    "beraberlik": 3.9,
+    "deplasman": 1.63
+   },
+   "marj": 9.21,
+   "basladi": false,
+   "ima": {
+    "ev": 0.203476089879009,
+    "beraberlik": 0.2347801037065489,
+    "deplasman": 0.5617438064144421
+   }
+  },
+  {
+   "macId": "ShxRGpve",
+   "saat": "15:15",
+   "lig": "Premier League",
+   "ulke": "Lebanon",
+   "ev": "Al Sahel",
+   "deplasman": "Tripoli",
+   "oran": {
+    "ev": 2.31,
+    "beraberlik": 2.95,
+    "deplasman": 3.05
+   },
+   "marj": 9.98,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3936344744613366,
+    "beraberlik": 0.3082358088154873,
+    "deplasman": 0.29812971672317623
+   }
+  },
+  {
+   "macId": "fuvJI69r",
+   "saat": "15:15",
+   "lig": "Premier League",
+   "ulke": "Lebanon",
+   "ev": "Nejmeh SC",
+   "deplasman": "Al Riyadi Abbasiyah",
+   "oran": {
+    "ev": 1.24,
+    "beraberlik": 5.2,
+    "deplasman": 10
+   },
+   "marj": 9.88,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7339656729900633,
+    "beraberlik": 0.17502258355916891,
+    "deplasman": 0.09101174345076785
+   }
+  },
+  {
+   "macId": "rsIaeklo",
+   "saat": "15:30",
+   "lig": "Division 2 A",
    "ulke": "Egypt",
-   "ev": "Petrojet",
-   "deplasman": "Abu Qir Semad",
+   "ev": "El Mansoura",
+   "deplasman": "Al Sekka",
    "oran": {
-    "ev": 1.79,
-    "beraberlik": 3.2,
+    "ev": 2.08,
+    "beraberlik": 2.7,
     "deplasman": 4
-   },
-   "marj": 12.12,
-   "basladi": false,
-   "ima": {
-    "ev": 0.49828713796325125,
-    "beraberlik": 0.2787293677981937,
-    "deplasman": 0.22298349423855496
-   }
-  },
-  {
-   "macId": "j5p2okM0",
-   "saat": "21:00",
-   "lig": "League Cup",
-   "ulke": "Egypt",
-   "ev": "ZED",
-   "deplasman": "Wadi Degla",
-   "oran": {
-    "ev": 2.24,
-    "beraberlik": 2.85,
-    "deplasman": 3.1
-   },
-   "marj": 11.99,
-   "basladi": false,
-   "ima": {
-    "ev": 0.3986373685872851,
-    "beraberlik": 0.31331498443351535,
-    "deplasman": 0.2880476469791996
-   }
-  },
-  {
-   "macId": "b1O2CKSk",
-   "saat": "21:00",
-   "lig": "CONCACAF Championship Women",
-   "ulke": "North & Central America",
-   "ev": "El Salvador W",
-   "deplasman": "Costa Rica W",
-   "oran": {
-    "ev": 3.43,
-    "beraberlik": 3.4,
-    "deplasman": 1.94
    },
    "marj": 10.11,
    "basladi": false,
    "ima": {
-    "ev": 0.2647698717897255,
-    "beraberlik": 0.26710607654081137,
-    "deplasman": 0.46812405166946325
+    "ev": 0.43661060802069857,
+    "beraberlik": 0.33635187580853815,
+    "deplasman": 0.22703751617076326
    }
   },
   {
-   "macId": "C0OpxA9M",
-   "saat": "21:30",
-   "lig": "Betano Pokalen",
-   "ulke": "Denmark",
-   "ev": "FC Copenhagen",
-   "deplasman": "Midtjylland",
+   "macId": "rZT8DlAT",
+   "saat": "15:30",
+   "lig": "Division 2 A",
+   "ulke": "Egypt",
+   "ev": "Kahrabaa Ismailia",
+   "deplasman": "Haras El Hodood",
    "oran": {
-    "ev": 2.2,
+    "ev": 2.07,
+    "beraberlik": 2.9,
+    "deplasman": 3.65
+   },
+   "marj": 10.19,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4384202787499742,
+    "beraberlik": 0.31294137138360223,
+    "deplasman": 0.24863834986642366
+   }
+  },
+  {
+   "macId": "fVOpJhth",
+   "saat": "15:30",
+   "lig": "Division 2 A",
+   "ulke": "Egypt",
+   "ev": "Pharco",
+   "deplasman": "El Ismaily",
+   "oran": {
+    "ev": 1.85,
+    "beraberlik": 3,
+    "deplasman": 4.4
+   },
+   "marj": 10.11,
+   "basladi": false,
+   "ima": {
+    "ev": 0.49088880624767567,
+    "beraberlik": 0.3027147638527333,
+    "deplasman": 0.20639642989959092
+   }
+  },
+  {
+   "macId": "SrNhHWA4",
+   "saat": "15:30",
+   "lig": "Division 2 A",
+   "ulke": "Egypt",
+   "ev": "Team FC",
+   "deplasman": "Al Nasr",
+   "oran": {
+    "ev": 3.15,
+    "beraberlik": 2.75,
+    "deplasman": 2.39
+   },
+   "marj": 9.95,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2887297647549806,
+    "beraberlik": 0.33072682144661414,
+    "deplasman": 0.3805434137984054
+   }
+  },
+  {
+   "macId": "QZxrF2H5",
+   "saat": "15:30",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Eyupspor",
+   "deplasman": "Musspor",
+   "oran": {
+    "ev": 5,
+    "beraberlik": 4.75,
+    "deplasman": 1.42
+   },
+   "marj": 11.48,
+   "basladi": false,
+   "ima": {
+    "ev": 0.17941215587179146,
+    "beraberlik": 0.1888549009176752,
+    "deplasman": 0.6317329432105333
+   }
+  },
+  {
+   "macId": "4xAykgO7",
+   "saat": "15:45",
+   "lig": "Persian Gulf Pro League",
+   "ulke": "Iran",
+   "ev": "Zob Ahan",
+   "deplasman": "Esteghlal F.C.",
+   "oran": {
+    "ev": 3.7,
     "beraberlik": 3.05,
-    "deplasman": 3.3
+    "deplasman": 2.03
    },
-   "marj": 8.54,
+   "marj": 9.07,
    "basladi": false,
    "ima": {
-    "ev": 0.4187643020594966,
-    "beraberlik": 0.30205949656750575,
-    "deplasman": 0.27917620137299776
+    "ev": 0.24778389194597292,
+    "beraberlik": 0.3005902951475738,
+    "deplasman": 0.45162581290645326
    }
   },
   {
-   "macId": "zLbS8CSk",
-   "saat": "21:30",
-   "lig": "Ligat ha'Al",
-   "ulke": "Israel",
-   "ev": "Maccabi Haifa",
-   "deplasman": "Beitar Jerusalem",
+   "macId": "zJuZEO87",
+   "saat": "15:45",
+   "lig": "Premier League",
+   "ulke": "Lebanon",
+   "ev": "Al Ansar",
+   "deplasman": "Jwayya",
    "oran": {
-    "ev": 2.52,
+    "ev": 2.25,
+    "beraberlik": 2.9,
+    "deplasman": 3.2
+   },
+   "marj": 10.18,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4033905672679852,
+    "beraberlik": 0.3129754401217127,
+    "deplasman": 0.2836339926103021
+   }
+  },
+  {
+   "macId": "bJqJkmdC",
+   "saat": "15:45",
+   "lig": "UAE League",
+   "ulke": "United Arab Emirates",
+   "ev": "Al Wahda",
+   "deplasman": "Al Wasl",
+   "oran": {
+    "ev": 3.05,
+    "beraberlik": 3.65,
+    "deplasman": 2.06
+   },
+   "marj": 8.73,
+   "basladi": false,
+   "ima": {
+    "ev": 0.30155006116023986,
+    "beraberlik": 0.25198018809280315,
+    "deplasman": 0.44646975074695705
+   }
+  },
+  {
+   "macId": "IVll3ZaB",
+   "saat": "16:00",
+   "lig": "Gamma Ethniki - Group 8",
+   "ulke": "Greece",
+   "ev": "Ionikos",
+   "deplasman": "Rouf FC",
+   "oran": {
+    "ev": 1.83,
+    "beraberlik": 3.2,
+    "deplasman": 4.2
+   },
+   "marj": 9.7,
+   "basladi": false,
+   "ima": {
+    "ev": 0.49810985101178556,
+    "beraberlik": 0.2848565710473649,
+    "deplasman": 0.21703357794084946
+   }
+  },
+  {
+   "macId": "AckqOkin",
+   "saat": "16:00",
+   "lig": "Stars League",
+   "ulke": "Iraq",
+   "ev": "Al Quwa Al Jawiya",
+   "deplasman": "Zakho",
+   "oran": {
+    "ev": 2.5,
+    "beraberlik": 2.85,
+    "deplasman": 2.85
+   },
+   "marj": 10.18,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3630573248407644,
+    "beraberlik": 0.3184713375796179,
+    "deplasman": 0.3184713375796179
+   }
+  },
+  {
+   "macId": "KKEN4TR6",
+   "saat": "16:00",
+   "lig": "Premier League",
+   "ulke": "Jordan",
+   "ev": "Al Salt",
+   "deplasman": "Al Arabi Irbid",
+   "oran": {
+    "ev": 1.65,
     "beraberlik": 3.6,
-    "deplasman": 2.36
+    "deplasman": 4.6
    },
-   "marj": 9.83,
+   "marj": 10.12,
    "basladi": false,
    "ima": {
-    "ev": 0.3612982241273729,
-    "beraberlik": 0.25290875688916103,
-    "deplasman": 0.385793018983466
+    "ev": 0.5503489531405782,
+    "beraberlik": 0.2522432701894317,
+    "deplasman": 0.19740777666999004
    }
   },
   {
-   "macId": "r98gGbBM",
-   "saat": "22:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Almeria",
-   "deplasman": "Granada CF",
+   "macId": "th4GjsH5",
+   "saat": "16:00",
+   "lig": "QSL",
+   "ulke": "Qatar",
+   "ev": "Shamal",
+   "deplasman": "Al Arabi",
    "oran": {
-    "ev": 1.87,
-    "beraberlik": 3.58,
-    "deplasman": 3.8
+    "ev": 1.96,
+    "beraberlik": 3.85,
+    "deplasman": 3.15
    },
-   "marj": 7.72,
+   "marj": 8.74,
    "basladi": false,
    "ima": {
-    "ev": 0.4964130109543653,
-    "beraberlik": 0.25929953365493386,
-    "deplasman": 0.24428745539070085
+    "ev": 0.46919431279620855,
+    "beraberlik": 0.23886255924170616,
+    "deplasman": 0.2919431279620853
    }
   },
   {
-   "macId": "U7PtpzVQ",
-   "saat": "22:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Cultural Leonesa",
-   "deplasman": "Castellon",
+   "macId": "0Qf1SgeL",
+   "saat": "16:05",
+   "lig": "Professional League",
+   "ulke": "Oman",
+   "ev": "Dhofar",
+   "deplasman": "Al Shabab",
    "oran": {
-    "ev": 4,
-    "beraberlik": 3.57,
-    "deplasman": 1.83
+    "ev": 4.3,
+    "beraberlik": 3.5,
+    "deplasman": 1.71
    },
-   "marj": 7.66,
+   "marj": 10.31,
    "basladi": false,
    "ima": {
-    "ev": 0.2322211203173486,
-    "beraberlik": 0.2601917314480096,
-    "deplasman": 0.5075871482346417
+    "ev": 0.21082851909257433,
+    "beraberlik": 0.25901789488516275,
+    "deplasman": 0.5301535860222629
    }
   },
   {
-   "macId": "4ptMcHmR",
-   "saat": "22:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Eldense",
-   "deplasman": "Tenerife",
+   "macId": "MygC8MtC",
+   "saat": "17:40",
+   "lig": "Saudi Professional League",
+   "ulke": "Saudi Arabia",
+   "ev": "Al Shabab",
+   "deplasman": "Al Ettifaq",
    "oran": {
-    "ev": 2.23,
-    "beraberlik": 2.97,
-    "deplasman": 3.43
+    "ev": 1.84,
+    "beraberlik": 3.95,
+    "deplasman": 3.7
    },
-   "marj": 7.67,
+   "marj": 6.69,
    "basladi": false,
    "ima": {
-    "ev": 0.41649529214075753,
-    "beraberlik": 0.31272205436831285,
-    "deplasman": 0.2707826534909298
+    "ev": 0.5093931895019345,
+    "beraberlik": 0.2372869540971036,
+    "deplasman": 0.25331985640096194
    }
   },
   {
-   "macId": "O4ootRTh",
-   "saat": "22:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Mirandes",
-   "deplasman": "Leganes",
+   "macId": "8EndC4sm",
+   "saat": "17:45",
+   "lig": "Saudi Professional League",
+   "ulke": "Saudi Arabia",
+   "ev": "Al Taawon",
+   "deplasman": "Abha",
    "oran": {
-    "ev": 2.58,
-    "beraberlik": 3.28,
-    "deplasman": 2.6
+    "ev": 1.77,
+    "beraberlik": 3.7,
+    "deplasman": 4.2
    },
-   "marj": 7.71,
+   "marj": 7.33,
    "basladi": false,
    "ima": {
-    "ev": 0.3598555176720791,
-    "beraberlik": 0.28305708402255003,
-    "deplasman": 0.3570873983053708
+    "ev": 0.5263692714155065,
+    "beraberlik": 0.2518036784879585,
+    "deplasman": 0.2218270500965349
    }
   },
   {
-   "macId": "Y3EKxhN0",
-   "saat": "22:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Sabadell",
-   "deplasman": "Gijon",
+   "macId": "jPzd7WrK",
+   "saat": "18:00",
+   "lig": "League Cup",
+   "ulke": "Egypt",
+   "ev": "Asyut Petroleum",
+   "deplasman": "Arab Contractors",
    "oran": {
-    "ev": 2.22,
-    "beraberlik": 2.97,
-    "deplasman": 3.47
+    "ev": 4.1,
+    "beraberlik": 3,
+    "deplasman": 1.85
    },
-   "marj": 7.53,
+   "marj": 11.78,
    "basladi": false,
    "ima": {
-    "ev": 0.41889304832396446,
-    "beraberlik": 0.3131119755148825,
-    "deplasman": 0.2679949761611531
+    "ev": 0.21820326321997252,
+    "beraberlik": 0.2982111264006291,
+    "deplasman": 0.4835856103793984
    }
   },
   {
-   "macId": "jy9b73Si",
-   "saat": "22:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Zamora",
-   "deplasman": "Valladolid",
+   "macId": "40Ixn4mJ",
+   "saat": "18:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Ankaragucu",
+   "deplasman": "Genclerbirligi",
    "oran": {
-    "ev": 3.38,
-    "beraberlik": 3.37,
-    "deplasman": 2.08
+    "ev": 11,
+    "beraberlik": 5.33,
+    "deplasman": 1.24
    },
-   "marj": 7.34,
+   "marj": 8.5,
    "basladi": false,
    "ima": {
-    "ev": 0.2756364379920254,
-    "beraberlik": 0.27645435027093346,
-    "deplasman": 0.44790921173704124
+    "ev": 0.08378888224018499,
+    "beraberlik": 0.17292264627430295,
+    "deplasman": 0.743288471485512
    }
   },
   {
-   "macId": "0xk6EreD",
-   "saat": "22:00",
-   "lig": "Division Profesional",
-   "ulke": "Bolivia",
-   "ev": "Always Ready",
-   "deplasman": "Blooming",
+   "macId": "dAeWMXIr",
+   "saat": "18:20",
+   "lig": "Professional League",
+   "ulke": "Oman",
+   "ev": "Fanja SC",
+   "deplasman": "Al Seeb",
    "oran": {
-    "ev": 1.08,
-    "beraberlik": 9.45,
-    "deplasman": 18.17
+    "ev": 5,
+    "beraberlik": 3.5,
+    "deplasman": 1.62
    },
-   "marj": 8.68,
+   "marj": 10.3,
    "basladi": false,
    "ima": {
-    "ev": 0.8519888000214354,
-    "beraberlik": 0.09737014857387835,
-    "deplasman": 0.05064105140468631
+    "ev": 0.18132395267029103,
+    "beraberlik": 0.2590342181004157,
+    "deplasman": 0.5596418292292933
    }
   },
   {
-   "macId": "z5CeQQme",
-   "saat": "22:00",
-   "lig": "KNVB Beker",
-   "ulke": "Netherlands",
-   "ev": "Eindhoven FC",
-   "deplasman": "Quick Boys",
+   "macId": "6qmRmRQO",
+   "saat": "18:25",
+   "lig": "UAE League",
+   "ulke": "United Arab Emirates",
+   "ev": "Al Jazira",
+   "deplasman": "Al Ain",
    "oran": {
-    "ev": 2.18,
-    "beraberlik": 3.58,
-    "deplasman": 2.82
+    "ev": 2.55,
+    "beraberlik": 3.35,
+    "deplasman": 2.44
+   },
+   "marj": 10.05,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3563441375852824,
+    "beraberlik": 0.27124703010222984,
+    "deplasman": 0.3724088323124877
+   }
+  },
+  {
+   "macId": "EJHNlLoI",
+   "saat": "18:30",
+   "lig": "QSL",
+   "ulke": "Qatar",
+   "ev": "Al Ahli Doha",
+   "deplasman": "Al Sadd",
+   "oran": {
+    "ev": 5,
+    "beraberlik": 4.7,
+    "deplasman": 1.46
+   },
+   "marj": 9.77,
+   "basladi": false,
+   "ima": {
+    "ev": 0.1821995645478201,
+    "beraberlik": 0.19382932398704267,
+    "deplasman": 0.6239711114651373
+   }
+  },
+  {
+   "macId": "pIIZoak4",
+   "saat": "19:00",
+   "lig": "Premier League",
+   "ulke": "Bahrain",
+   "ev": "Al Ahli Manama",
+   "deplasman": "Al Najma",
+   "oran": {
+    "ev": 1.96,
+    "beraberlik": 3.4,
+    "deplasman": 3.4
+   },
+   "marj": 9.84,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4644808743169399,
+    "beraberlik": 0.2677595628415301,
+    "deplasman": 0.2677595628415301
+   }
+  },
+  {
+   "macId": "vLFRmLKi",
+   "saat": "19:00",
+   "lig": "Premier League",
+   "ulke": "Bahrain",
+   "ev": "Al Ittifaq",
+   "deplasman": "Sitra",
+   "oran": {
+    "ev": 1.93,
+    "beraberlik": 3.3,
+    "deplasman": 3.55
+   },
+   "marj": 10.29,
+   "basladi": false,
+   "ima": {
+    "ev": 0.469812115257364,
+    "beraberlik": 0.2747689037717311,
+    "deplasman": 0.25541898097090493
+   }
+  },
+  {
+   "macId": "8vGxrxD7",
+   "saat": "19:00",
+   "lig": "Cyprus League",
+   "ulke": "Cyprus",
+   "ev": "Aris",
+   "deplasman": "Omonia 29th May",
+   "oran": {
+    "ev": 1.21,
+    "beraberlik": 6.23,
+    "deplasman": 9.05
+   },
+   "marj": 9.75,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7530556175145552,
+    "beraberlik": 0.14625959826526674,
+    "deplasman": 0.1006847842201781
+   }
+  },
+  {
+   "macId": "SpIV27dJ",
+   "saat": "19:00",
+   "lig": "Premier League",
+   "ulke": "Jordan",
+   "ev": "Al Jazeera Amman",
+   "deplasman": "Al Hussein",
+   "oran": {
+    "ev": 6.4,
+    "beraberlik": 4.3,
+    "deplasman": 1.4
+   },
+   "marj": 10.31,
+   "basladi": false,
+   "ima": {
+    "ev": 0.1416470588235294,
+    "beraberlik": 0.2108235294117647,
+    "deplasman": 0.6475294117647058
+   }
+  },
+  {
+   "macId": "h4qAejXq",
+   "saat": "19:00",
+   "lig": "Polish Cup",
+   "ulke": "Poland",
+   "ev": "Termalica B-B.",
+   "deplasman": "Jagiellonia",
+   "oran": {
+    "ev": 4.3,
+    "beraberlik": 3.8,
+    "deplasman": 1.63
+   },
+   "marj": 10.92,
+   "basladi": false,
+   "ima": {
+    "ev": 0.20966049487188168,
+    "beraberlik": 0.2372474020918661,
+    "deplasman": 0.5530921030362523
+   }
+  },
+  {
+   "macId": "Iq2C5DS9",
+   "saat": "19:30",
+   "lig": "efbet League",
+   "ulke": "Bulgaria",
+   "ev": "Levski Sofia",
+   "deplasman": "Ludogorets",
+   "oran": {
+    "ev": 2.05,
+    "beraberlik": 3.2,
+    "deplasman": 3.42
    },
    "marj": 9.27,
    "basladi": false,
    "ima": {
-    "ev": 0.419817362231574,
-    "beraberlik": 0.25564297476671266,
-    "deplasman": 0.3245396630017133
+    "ev": 0.4464205588415257,
+    "beraberlik": 0.28598817050785236,
+    "deplasman": 0.2675912706506221
    }
   },
   {
-   "macId": "WQYaD8uH",
-   "saat": "22:30",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Chelsea",
-   "deplasman": "Crystal Palace",
+   "macId": "f1ZDqcKc",
+   "saat": "19:30",
+   "lig": "Prva liga",
+   "ulke": "Slovenia",
+   "ev": "Celje",
+   "deplasman": "Radomlje",
    "oran": {
-    "ev": 1.57,
-    "beraberlik": 4.48,
-    "deplasman": 4.95
+    "ev": 1.29,
+    "beraberlik": 5.33,
+    "deplasman": 7.45
    },
-   "marj": 6.22,
+   "marj": 9.7,
    "basladi": false,
    "ima": {
-    "ev": 0.5996576629683812,
-    "beraberlik": 0.21014788635275858,
-    "deplasman": 0.1901944506788603
+    "ev": 0.7066235783801675,
+    "beraberlik": 0.1710214664372263,
+    "deplasman": 0.12235495518260621
    }
   },
   {
-   "macId": "zNNw6QXj",
-   "saat": "22:30",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Hull",
-   "deplasman": "Nottingham",
+   "macId": "2ZfAbYLU",
+   "saat": "19:45",
+   "lig": "NB I.",
+   "ulke": "Hungary",
+   "ev": "Ferencvaros",
+   "deplasman": "Honved",
    "oran": {
-    "ev": 4.08,
-    "beraberlik": 3.5,
-    "deplasman": 1.9
-   },
-   "marj": 5.71,
-   "basladi": false,
-   "ima": {
-    "ev": 0.23185272993515096,
-    "beraberlik": 0.2702740394672617,
-    "deplasman": 0.4978732305975873
-   }
-  },
-  {
-   "macId": "2TFPTTPc",
-   "saat": "22:30",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Liverpool",
-   "deplasman": "Sunderland",
-   "oran": {
-    "ev": 1.28,
-    "beraberlik": 5.86,
+    "ev": 1.22,
+    "beraberlik": 5.77,
     "deplasman": 9.78
    },
-   "marj": 5.41,
+   "marj": 9.52,
    "basladi": false,
    "ima": {
-    "ev": 0.741119875856718,
-    "beraberlik": 0.16188283977757661,
-    "deplasman": 0.09699728436570543
+    "ev": 0.748400564444256,
+    "beraberlik": 0.1582406739379536,
+    "deplasman": 0.09335876161779061
    }
   },
   {
-   "macId": "zsEXR7fA",
-   "saat": "22:30",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Manchester City",
-   "deplasman": "Leeds",
+   "macId": "W4Nlhbwh",
+   "saat": "20:00",
+   "lig": "HNL",
+   "ulke": "Croatia",
+   "ev": "Rijeka",
+   "deplasman": "Din. Zagreb",
    "oran": {
-    "ev": 1.61,
-    "beraberlik": 4.21,
-    "deplasman": 5
+    "ev": 3.42,
+    "beraberlik": 3.37,
+    "deplasman": 2.02
    },
-   "marj": 5.86,
+   "marj": 8.42,
    "basladi": false,
    "ima": {
-    "ev": 0.5867088836922802,
-    "beraberlik": 0.22437085575880555,
-    "deplasman": 0.18892026054891425
+    "ev": 0.2696939923616944,
+    "beraberlik": 0.2736953869071201,
+    "deplasman": 0.4566106207311856
    }
   },
   {
-   "macId": "2yndNOIc",
-   "saat": "22:30",
-   "lig": "WWIN Liga BiH",
-   "ulke": "Bosnia and Herzegovina",
-   "ev": "Zrinjski",
-   "deplasman": "Borac Banja Luka",
+   "macId": "trBW3JZQ",
+   "saat": "20:00",
+   "lig": "Cyprus League",
+   "ulke": "Cyprus",
+   "ev": "Krasava",
+   "deplasman": "Nea Salamis",
    "oran": {
-    "ev": 2.29,
-    "beraberlik": 2.98,
-    "deplasman": 2.85
+    "ev": 2.95,
+    "beraberlik": 3.25,
+    "deplasman": 2.14
    },
-   "marj": 12.31,
+   "marj": 11.4,
    "basladi": false,
    "ima": {
-    "ev": 0.3888077569276267,
-    "beraberlik": 0.2987817997866662,
-    "deplasman": 0.31241044328570705
+    "ev": 0.3043031217868784,
+    "beraberlik": 0.276213602852705,
+    "deplasman": 0.4194832753604165
    }
   },
   {
-   "macId": "xx1dBEkd",
-   "saat": "22:45",
-   "lig": "DFB Pokal",
-   "ulke": "Germany",
-   "ev": "Bochum",
-   "deplasman": "Augsburg",
+   "macId": "zo8O5u5E",
+   "saat": "20:00",
+   "lig": "Cyprus League",
+   "ulke": "Cyprus",
+   "ev": "Omonia",
+   "deplasman": "Pafos",
    "oran": {
-    "ev": 3.27,
-    "beraberlik": 3.7,
-    "deplasman": 2.06
+    "ev": 1.77,
+    "beraberlik": 3.45,
+    "deplasman": 3.9
    },
-   "marj": 6.15,
+   "marj": 11.12,
    "basladi": false,
    "ima": {
-    "ev": 0.288087930695614,
-    "beraberlik": 0.2546074414526102,
-    "deplasman": 0.4573046278517757
+    "ev": 0.5084169358952559,
+    "beraberlik": 0.26083999319843565,
+    "deplasman": 0.23074307090630847
    }
   },
   {
-   "macId": "YuCIIdcM",
-   "saat": "22:45",
-   "lig": "DFB Pokal",
-   "ulke": "Germany",
-   "ev": "Eintracht Frankfurt",
-   "deplasman": "Dortmund",
+   "macId": "SfBwCem4",
+   "saat": "20:30",
+   "lig": "Saudi Professional League",
+   "ulke": "Saudi Arabia",
+   "ev": "Al Hilal",
+   "deplasman": "Al Diriyah",
    "oran": {
-    "ev": 3.2,
-    "beraberlik": 3.88,
-    "deplasman": 2.01
+    "ev": 1.2,
+    "beraberlik": 6.8,
+    "deplasman": 10
    },
-   "marj": 6.77,
+   "marj": 8.04,
    "basladi": false,
    "ima": {
-    "ev": 0.2926730414158548,
-    "beraberlik": 0.24137982797183907,
-    "deplasman": 0.46594713061230625
+    "ev": 0.7713248638838475,
+    "beraberlik": 0.13611615245009073,
+    "deplasman": 0.0925589836660617
    }
   },
   {
-   "macId": "riRYod0E",
-   "saat": "23:00",
+   "macId": "jwCMknlf",
+   "saat": "20:30",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Goztepe",
+   "deplasman": "Erciyes 38",
+   "oran": {
+    "ev": 1.16,
+    "beraberlik": 6.33,
+    "deplasman": 15.5
+   },
+   "marj": 8.46,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7948537644060409,
+    "beraberlik": 0.14566040548357148,
+    "deplasman": 0.05948583011038757
+   }
+  },
+  {
+   "macId": "6NakGfzG",
+   "saat": "20:45",
+   "lig": "Ligat ha'Al",
+   "ulke": "Israel",
+   "ev": "H. Beer Sheva",
+   "deplasman": "Sakhnin",
+   "oran": {
+    "ev": 1.42,
+    "beraberlik": 4.43,
+    "deplasman": 6.07
+   },
+   "marj": 9.47,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6433022887505053,
+    "beraberlik": 0.20620524831280307,
+    "deplasman": 0.1504924629366915
+   }
+  },
+  {
+   "macId": "nRlyYHk4",
+   "saat": "20:45",
+   "lig": "KNVB Beker",
+   "ulke": "Netherlands",
+   "ev": "FC Emmen",
+   "deplasman": "Utrecht",
+   "oran": {
+    "ev": 4.43,
+    "beraberlik": 4.33,
+    "deplasman": 1.56
+   },
+   "marj": 9.77,
+   "basladi": false,
+   "ima": {
+    "ev": 0.20564122079305885,
+    "beraberlik": 0.21039044067280616,
+    "deplasman": 0.583968338534135
+   }
+  },
+  {
+   "macId": "bsMCq0zo",
+   "saat": "21:00",
    "lig": "Copa del Rey",
    "ulke": "Spain",
-   "ev": "Arosa SC",
-   "deplasman": "Celta Vigo",
+   "ev": "Atl. Paso",
+   "deplasman": "Sevilla",
    "oran": {
-    "ev": 10,
-    "beraberlik": 6.48,
-    "deplasman": 1.22
-   },
-   "marj": 7.4,
-   "basladi": false,
-   "ima": {
-    "ev": 0.0931104662118871,
-    "beraberlik": 0.14368899106772698,
-    "deplasman": 0.7632005427203861
-   }
-  },
-  {
-   "macId": "jimwrmat",
-   "saat": "23:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Rayo Majadahonda",
-   "deplasman": "Mallorca",
-   "oran": {
-    "ev": 3.5,
-    "beraberlik": 3.57,
-    "deplasman": 1.98
-   },
-   "marj": 7.09,
-   "basladi": false,
-   "ima": {
-    "ev": 0.26680405833861764,
-    "beraberlik": 0.26157260621433104,
-    "deplasman": 0.47162333544705143
-   }
-  },
-  {
-   "macId": "vPuTyzR7",
-   "saat": "23:00",
-   "lig": "Copa del Rey",
-   "ulke": "Spain",
-   "ev": "Sestao",
-   "deplasman": "Villarreal",
-   "oran": {
-    "ev": 8.95,
+    "ev": 8.48,
     "beraberlik": 5.78,
     "deplasman": 1.27
    },
-   "marj": 7.21,
+   "marj": 7.83,
    "basladi": false,
    "ima": {
-    "ev": 0.1042134867351618,
-    "beraberlik": 0.161368634304446,
-    "deplasman": 0.7344178789603921
+    "ev": 0.10935782112668083,
+    "beraberlik": 0.1604419244211511,
+    "deplasman": 0.7302002544521681
    }
   },
   {
-   "macId": "rRXxPyAT",
+   "macId": "zPEidwKj",
+   "saat": "21:00",
+   "lig": "Copa del Rey",
+   "ulke": "Spain",
+   "ev": "Real Avila",
+   "deplasman": "Getafe",
+   "oran": {
+    "ev": 5.72,
+    "beraberlik": 3.78,
+    "deplasman": 1.56
+   },
+   "marj": 8.04,
+   "basladi": false,
+   "ima": {
+    "ev": 0.1618150684931507,
+    "beraberlik": 0.24486301369863017,
+    "deplasman": 0.5933219178082191
+   }
+  },
+  {
+   "macId": "0bMR1A6s",
+   "saat": "21:00",
+   "lig": "League Cup",
+   "ulke": "Egypt",
+   "ev": "El Gaish",
+   "deplasman": "Al Ittihad",
+   "oran": {
+    "ev": 2.7,
+    "beraberlik": 2.65,
+    "deplasman": 2.7
+   },
+   "marj": 11.81,
+   "basladi": false,
+   "ima": {
+    "ev": 0.33124999999999993,
+    "beraberlik": 0.3375,
+    "deplasman": 0.33124999999999993
+   }
+  },
+  {
+   "macId": "x8yKE2G8",
+   "saat": "21:00",
+   "lig": "Ligat ha'Al",
+   "ulke": "Israel",
+   "ev": "Hapoel Tel Aviv",
+   "deplasman": "Netanya",
+   "oran": {
+    "ev": 1.78,
+    "beraberlik": 3.62,
+    "deplasman": 3.88
+   },
+   "marj": 9.58,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5126954693454424,
+    "beraberlik": 0.25209887719195784,
+    "deplasman": 0.23520565346259986
+   }
+  },
+  {
+   "macId": "dA3238Rp",
+   "saat": "21:00",
+   "lig": "Allsvenskan",
+   "ulke": "Sweden",
+   "ev": "Varberg",
+   "deplasman": "Orgryte",
+   "oran": {
+    "ev": 2.45,
+    "beraberlik": 3.45,
+    "deplasman": 2.58
+   },
+   "marj": 8.56,
+   "basladi": false,
+   "ima": {
+    "ev": 0.37597414940125445,
+    "beraberlik": 0.26699613508205033,
+    "deplasman": 0.35702971551669516
+   }
+  },
+  {
+   "macId": "GMpVU3uf",
+   "saat": "22:00",
+   "lig": "Division Profesional",
+   "ulke": "Bolivia",
+   "ev": "SA Bulo Bulo",
+   "deplasman": "GV San Jose",
+   "oran": {
+    "ev": 1.6,
+    "beraberlik": 4.25,
+    "deplasman": 4.03
+   },
+   "marj": 10.84,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5638590311270597,
+    "beraberlik": 0.21227634113018717,
+    "deplasman": 0.2238646277427532
+   }
+  },
+  {
+   "macId": "fs5ue3yI",
+   "saat": "22:00",
+   "lig": "Betano Pokalen",
+   "ulke": "Denmark",
+   "ev": "Lyngby",
+   "deplasman": "Nordsjaelland",
+   "oran": {
+    "ev": 4.73,
+    "beraberlik": 4.17,
+    "deplasman": 1.57
+   },
+   "marj": 8.82,
+   "basladi": false,
+   "ima": {
+    "ev": 0.19428674871131343,
+    "beraberlik": 0.2203780147253028,
+    "deplasman": 0.5853352365633838
+   }
+  },
+  {
+   "macId": "bsAAZUQ8",
+   "saat": "22:00",
+   "lig": "KNVB Beker",
+   "ulke": "Netherlands",
+   "ev": "Roda",
+   "deplasman": "RKAV Volendam",
+   "oran": {
+    "ev": 1.42,
+    "beraberlik": 4.62,
+    "deplasman": 5.68
+   },
+   "marj": 9.67,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6421125781792911,
+    "beraberlik": 0.197359277275886,
+    "deplasman": 0.16052814454482278
+   }
+  },
+  {
+   "macId": "0dcfI2u1",
+   "saat": "22:30",
+   "lig": "Swiss Cup",
+   "ulke": "Switzerland",
+   "ev": "Xamax",
+   "deplasman": "Servette",
+   "oran": {
+    "ev": 4.49,
+    "beraberlik": 3.7,
+    "deplasman": 1.67
+   },
+   "marj": 9.18,
+   "basladi": false,
+   "ima": {
+    "ev": 0.20399269733214923,
+    "beraberlik": 0.2475478948706351,
+    "deplasman": 0.5484594077972157
+   }
+  },
+  {
+   "macId": "29N3K5bt",
+   "saat": "22:45",
+   "lig": "Ligue 3",
+   "ulke": "France",
+   "ev": "Caen",
+   "deplasman": "Cannes",
+   "oran": {
+    "ev": 2.33,
+    "beraberlik": 3.2,
+    "deplasman": 2.8
+   },
+   "marj": 9.88,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3905841325196164,
+    "beraberlik": 0.28439407149084567,
+    "deplasman": 0.3250217959895379
+   }
+  },
+  {
+   "macId": "ht3BKPnp",
+   "saat": "23:00",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Tottenham",
+   "deplasman": "Fulham",
+   "oran": {
+    "ev": 1.75,
+    "beraberlik": 3.74,
+    "deplasman": 4.59
+   },
+   "marj": 5.67,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5407808065120763,
+    "beraberlik": 0.2530391474321212,
+    "deplasman": 0.2061800460558025
+   }
+  },
+  {
+   "macId": "WUlgv5b5",
+   "saat": "23:00",
+   "lig": "Copa del Rey",
+   "ulke": "Spain",
+   "ev": "Amorebieta",
+   "deplasman": "Osasuna",
+   "oran": {
+    "ev": 5.87,
+    "beraberlik": 4.52,
+    "deplasman": 1.46
+   },
+   "marj": 7.65,
+   "basladi": false,
+   "ima": {
+    "ev": 0.15824736582113963,
+    "beraberlik": 0.2055115126924977,
+    "deplasman": 0.6362411214863627
+   }
+  },
+  {
+   "macId": "veh1xqTH",
+   "saat": "23:00",
+   "lig": "Copa del Rey",
+   "ulke": "Spain",
+   "ev": "CD Coria",
+   "deplasman": "Malaga",
+   "oran": {
+    "ev": 3.65,
+    "beraberlik": 3.68,
+    "deplasman": 1.88
+   },
+   "marj": 7.76,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2542370389969279,
+    "beraberlik": 0.2521644544398877,
+    "deplasman": 0.4935985065631845
+   }
+  },
+  {
+   "macId": "6RFE3LRG",
+   "saat": "23:00",
+   "lig": "Copa del Rey",
+   "ulke": "Spain",
+   "ev": "Jaen",
+   "deplasman": "Valencia",
+   "oran": {
+    "ev": 4.02,
+    "beraberlik": 3.87,
+    "deplasman": 1.74
+   },
+   "marj": 8.19,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2299323909035034,
+    "beraberlik": 0.23884449907805774,
+    "deplasman": 0.5312231100184388
+   }
+  },
+  {
+   "macId": "M1SYjrrB",
+   "saat": "23:00",
+   "lig": "Copa del Rey",
+   "ulke": "Spain",
+   "ev": "Zaragoza",
+   "deplasman": "Burgos CF",
+   "oran": {
+    "ev": 2.44,
+    "beraberlik": 3.18,
+    "deplasman": 2.82
+   },
+   "marj": 7.89,
+   "basladi": false,
+   "ima": {
+    "ev": 0.37986072281807554,
+    "beraberlik": 0.29146546027550446,
+    "deplasman": 0.32867381690642
+   }
+  },
+  {
+   "macId": "viz5KeNP",
    "saat": "23:00",
    "lig": "Coppa Italia",
    "ulke": "Italy",
-   "ev": "Como",
-   "deplasman": "Cremonese",
+   "ev": "Juventus",
+   "deplasman": "Sassuolo",
    "oran": {
-    "ev": 1.17,
-    "beraberlik": 7.18,
-    "deplasman": 11.67
+    "ev": 1.29,
+    "beraberlik": 5.3,
+    "deplasman": 8.15
    },
-   "marj": 7.97,
+   "marj": 8.66,
    "basladi": false,
    "ima": {
-    "ev": 0.7916341899625018,
-    "beraberlik": 0.1289988861080957,
-    "deplasman": 0.07936692392940249
+    "ev": 0.713430395322526,
+    "beraberlik": 0.17364626603133182,
+    "deplasman": 0.11292333864614217
    }
   },
   {
-   "macId": "C4dTvQ2l",
+   "macId": "4KE3JIzB",
    "saat": "23:00",
    "lig": "KNVB Beker",
    "ulke": "Netherlands",
-   "ev": "Sittard",
-   "deplasman": "Twente",
+   "ev": "Ajax",
+   "deplasman": "Den Bosch",
    "oran": {
-    "ev": 6.23,
-    "beraberlik": 4.83,
-    "deplasman": 1.38
+    "ev": 1.08,
+    "beraberlik": 9.4,
+    "deplasman": 17.83
    },
-   "marj": 9.22,
+   "marj": 8.84,
    "basladi": false,
    "ima": {
-    "ev": 0.14696485623003194,
-    "beraberlik": 0.1895633652822151,
-    "deplasman": 0.663471778487753
-   }
-  },
-  {
-   "macId": "QkmBFBOF",
-   "saat": "23:00",
-   "lig": "Polish Cup",
-   "ulke": "Poland",
-   "ev": "Polonia Warszawa",
-   "deplasman": "Rakow",
-   "oran": {
-    "ev": 3.18,
-    "beraberlik": 3.45,
-    "deplasman": 1.97
-   },
-   "marj": 11.19,
-   "basladi": false,
-   "ima": {
-    "ev": 0.2828092426379717,
-    "beraberlik": 0.26067634538804346,
-    "deplasman": 0.45651441197398474
-   }
-  },
-  {
-   "macId": "vaQbgmlo",
-   "saat": "23:15",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Aston Villa",
-   "deplasman": "Everton",
-   "oran": {
-    "ev": 1.91,
-    "beraberlik": 3.65,
-    "deplasman": 3.8
-   },
-   "marj": 6.07,
-   "basladi": false,
-   "ima": {
-    "ev": 0.4936030890229363,
-    "beraberlik": 0.2582964109681667,
-    "deplasman": 0.24810050000889694
-   }
-  },
-  {
-   "macId": "8GZSb9QN",
-   "saat": "23:15",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Bournemouth",
-   "deplasman": "Brighton",
-   "oran": {
-    "ev": 2.1,
-    "beraberlik": 3.56,
-    "deplasman": 3.28
-   },
-   "marj": 6.2,
-   "basladi": false,
-   "ima": {
-    "ev": 0.4484040428865473,
-    "beraberlik": 0.2645080028263341,
-    "deplasman": 0.2870879542871187
-   }
-  },
-  {
-   "macId": "vJGhFUA4",
-   "saat": "23:15",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Brentford",
-   "deplasman": "Arsenal",
-   "oran": {
-    "ev": 3.69,
-    "beraberlik": 3.64,
-    "deplasman": 1.94
-   },
-   "marj": 6.12,
-   "basladi": false,
-   "ima": {
-    "ev": 0.25537578023853785,
-    "beraberlik": 0.25888368930774847,
-    "deplasman": 0.48574053045371374
-   }
-  },
-  {
-   "macId": "McCuQoPM",
-   "saat": "23:15",
-   "lig": "Premier League",
-   "ulke": "England",
-   "ev": "Newcastle",
-   "deplasman": "Manchester Utd",
-   "oran": {
-    "ev": 2.29,
-    "beraberlik": 3.79,
-    "deplasman": 2.74
-   },
-   "marj": 6.55,
-   "basladi": false,
-   "ima": {
-    "ev": 0.4098380712202476,
-    "beraberlik": 0.24763302984020236,
-    "deplasman": 0.34252889893954996
-   }
-  },
-  {
-   "macId": "EwdCQpJ5",
-   "saat": "23:15",
-   "lig": "Liga Portugal 2",
-   "ulke": "Portugal",
-   "ev": "Leiria",
-   "deplasman": "Sporting CP B",
-   "oran": {
-    "ev": 1.91,
-    "beraberlik": 3.43,
-    "deplasman": 3.47
-   },
-   "marj": 10.33,
-   "basladi": false,
-   "ima": {
-    "ev": 0.4745445773909438,
-    "beraberlik": 0.2642507705004964,
-    "deplasman": 0.26120465210855986
-   }
-  },
-  {
-   "macId": "4v9a9AC6",
-   "saat": "23:30",
-   "lig": "LaLiga",
-   "ulke": "Spain",
-   "ev": "Barcelona",
-   "deplasman": "Atl. Madrid",
-   "oran": {
-    "ev": 1.39,
-    "beraberlik": 5.61,
-    "deplasman": 6.35
-   },
-   "marj": 5.52,
-   "basladi": false,
-   "ima": {
-    "ev": 0.6818168768505528,
-    "beraberlik": 0.1689350193979088,
-    "deplasman": 0.14924810375153832
+    "ev": 0.8507266621457547,
+    "beraberlik": 0.09774306331036331,
+    "deplasman": 0.051530274543881954
    }
   }
  ],
  "tahminler": [
-  {
-   "ev": "Liverpool",
-   "deplasman": "Sunderland",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "22:30",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 157,
-   "n": 183,
-   "yuzde": 86,
-   "oran": 1.28,
-   "macId": "2TFPTTPc",
-   "basabas": 78.1,
-   "fark": 7.7,
-   "esik": 2.6,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 38,
-     "deplasman": 19
-    },
-    "yuzde": 66.8,
-    "fark": -11.4,
-    "beklenenDeger": -0.146,
-    "beklenenGol": 2.51
-   },
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Chelsea",
-   "deplasman": "Crystal Palace",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "22:30",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 97,
-   "n": 141,
-   "yuzde": 69,
-   "oran": 1.57,
-   "macId": "WQYaD8uH",
-   "basabas": 63.7,
-   "fark": 5.1,
-   "esik": 3.9,
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Newcastle",
-   "deplasman": "Man Utd",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "23:15",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 77,
-   "n": 122,
-   "yuzde": 63,
-   "oran": 2.29,
-   "macId": "McCuQoPM",
-   "basabas": 43.7,
-   "fark": 19.4,
-   "esik": 4.4,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 15,
-     "deplasman": 18
-    },
-    "yuzde": 57.9,
-    "fark": 14.2,
-    "beklenenDeger": 0.325,
-    "beklenenGol": 3.56
-   },
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Bournemouth",
-   "deplasman": "Brighton",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "23:15",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 65,
-   "n": 107,
-   "yuzde": 61,
-   "oran": 2.1,
-   "macId": "8GZSb9QN",
-   "basabas": 47.6,
-   "fark": 13.1,
-   "esik": 4.7,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 19,
-     "deplasman": 20
-    },
-    "yuzde": 35.5,
-    "fark": -12.1,
-    "beklenenDeger": -0.255,
-    "beklenenGol": 2.55
-   },
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Real Sociedad",
-   "deplasman": "Real Madrid",
-   "lig": "Spain Primera Liga",
-   "tarih": "2026-12-02",
-   "saat": "21:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 56,
-   "n": 69,
-   "yuzde": 81,
-   "oran": 1.4,
-   "macId": "SYXHE5ln",
-   "basabas": 71.4,
-   "fark": 9.7,
-   "esik": 4.8,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 19,
-     "deplasman": 19
-    },
-    "yuzde": 59.1,
-    "fark": -12.3,
-    "beklenenDeger": -0.172,
-    "beklenenGol": 4.14
-   },
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Hull",
-   "deplasman": "Nottm Forest",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "22:30",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 48,
-   "n": 107,
-   "yuzde": 45,
-   "oran": 4.08,
-   "macId": "zNNw6QXj",
-   "basabas": 24.5,
-   "fark": 20.4,
-   "esik": 4.8,
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Aston Villa",
-   "deplasman": "Everton",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "23:15",
-   "etiket": "MS X",
-   "kural": {
-    "tip": "ms",
-    "secim": "X"
-   },
-   "k": 44,
-   "n": 96,
-   "yuzde": 46,
-   "oran": 3.65,
-   "macId": "vaQbgmlo",
-   "basabas": 27.4,
-   "fark": 18.4,
-   "esik": 5.1,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 19,
-     "deplasman": 15
-    },
-    "yuzde": 25.6,
-    "fark": -1.8,
-    "beklenenDeger": -0.064,
-    "beklenenGol": 2.73
-   },
-   "durum": "bekliyor"
-  },
-  {
-   "ev": "Maccabi Haifa",
-   "deplasman": "Beitar Jerusalem",
-   "lig": "Israel Premier League",
-   "tarih": "2026-12-02",
-   "saat": "21:30",
-   "etiket": "MS X",
-   "kural": {
-    "tip": "ms",
-    "secim": "X"
-   },
-   "k": 10,
-   "n": 18,
-   "yuzde": 56,
-   "oran": 3.6,
-   "macId": "zLbS8CSk",
-   "basabas": 27.8,
-   "fark": 27.8,
-   "esik": 11.7,
-   "durum": "bekliyor"
-  }
- ],
- "elenenler": [
-  {
-   "ev": "Man City",
-   "deplasman": "Leeds",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "22:30",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 92,
-   "n": 147,
-   "yuzde": 63,
-   "oran": 1.61,
-   "macId": "zsEXR7fA",
-   "basabas": 62.1,
-   "fark": 0.5,
-   "esik": 4,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 19,
-     "deplasman": 14
-    },
-    "yuzde": 51.6,
-    "fark": -10.5,
-    "beklenenDeger": -0.169,
-    "beklenenGol": 3.28
-   },
-   "neden": "gurultu esigini gecemedi"
-  },
-  {
-   "ev": "Brentford",
-   "deplasman": "Arsenal",
-   "lig": "England Premier League",
-   "tarih": "2026-12-02",
-   "saat": "23:15",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 44,
-   "n": 98,
-   "yuzde": 45,
-   "oran": 1.94,
-   "macId": "vJGhFUA4",
-   "basabas": 51.5,
-   "fark": -6.6,
-   "esik": 5,
-   "model": {
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 15,
-     "deplasman": 19
-    },
-    "yuzde": 29.5,
-    "fark": -22,
-    "beklenenDeger": -0.427,
-    "beklenenGol": 2.69
-   },
-   "neden": "gurultu esigini gecemedi"
-  },
-  {
-   "ev": "Rangers",
-   "deplasman": "Dundee Utd",
-   "lig": "Scotland Premiership",
-   "tarih": "2026-12-02",
-   "saat": "22:45",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 29,
-   "n": 37,
-   "yuzde": 78,
-   "neden": "oran bulunamadi"
-  },
-  {
-   "ev": "Dundee",
-   "deplasman": "Celtic",
-   "lig": "Scotland Premiership",
-   "tarih": "2026-12-02",
-   "saat": "22:45",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 26,
-   "n": 32,
-   "yuzde": 81,
-   "neden": "oran bulunamadi"
-  },
-  {
-   "ev": "Como",
-   "deplasman": "Cremonese",
-   "lig": "Coppa Italia",
-   "tarih": "2026-12-02",
-   "saat": "23:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 25,
-   "n": 30,
-   "yuzde": 83,
-   "oran": 1.17,
-   "macId": "rRXxPyAT",
-   "basabas": 85.5,
-   "fark": -2.1,
-   "esik": 7.1,
-   "model": {
-    "yetersiz": true,
-    "kaynak": "genel",
-    "macSayisi": {
-     "ev": 18,
-     "deplasman": 2
-    },
-    "gerekli": 8
-   },
-   "neden": "gurultu esigini gecemedi"
-  },
   {
    "ev": "Tottenham",
    "deplasman": "Fulham",
@@ -1145,90 +1414,92 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 23,
-   "n": 35,
-   "yuzde": 66,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Barcelona",
-   "deplasman": "Atletico Madrid",
-   "lig": "Spain Primera Liga",
-   "tarih": "2026-12-02",
-   "saat": "23:30",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 20,
-   "n": 32,
-   "yuzde": 63,
-   "oran": 1.39,
-   "macId": "4v9a9AC6",
-   "basabas": 71.9,
-   "fark": -9.4,
-   "esik": 8.6,
+   "k": 57,
+   "n": 75,
+   "yuzde": 76,
+   "oran": 1.75,
+   "macId": "ht3BKPnp",
+   "basabas": 57.1,
+   "fark": 18.9,
+   "esik": 5,
    "model": {
     "kaynak": "genel",
     "macSayisi": {
-     "ev": 19,
-     "deplasman": 19
+     "ev": 14,
+     "deplasman": 15
     },
-    "yuzde": 64.6,
-    "fark": -7.3,
-    "beklenenDeger": -0.102,
-    "beklenenGol": 3.96
+    "yuzde": 48.2,
+    "fark": -8.9,
+    "beklenenDeger": -0.156,
+    "beklenenGol": 2.25
+   },
+   "durum": "bekliyor"
+  },
+  {
+   "ev": "Levski Sofia",
+   "deplasman": "Ludogorets Razgrad",
+   "lig": "Bulgaria First League",
+   "tarih": "2026-12-03",
+   "saat": "19:30",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 4,
+   "n": 7,
+   "yuzde": 57,
+   "oran": 3.2,
+   "macId": "Iq2C5DS9",
+   "basabas": 31.3,
+   "fark": 25.9,
+   "esik": 18.8,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 29,
+     "deplasman": 16
+    },
+    "yuzde": 28.5,
+    "fark": -2.7,
+    "beklenenDeger": -0.088,
+    "beklenenGol": 2.22
+   },
+   "durum": "bekliyor"
+  }
+ ],
+ "elenenler": [
+  {
+   "ev": "Juventus",
+   "deplasman": "Sassuolo",
+   "lig": "Coppa Italia",
+   "tarih": "2026-12-03",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 12,
+   "n": 15,
+   "yuzde": 80,
+   "oran": 1.29,
+   "macId": "viz5KeNP",
+   "basabas": 77.5,
+   "fark": 2.5,
+   "esik": 11,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 18,
+     "deplasman": 15
+    },
+    "yuzde": 74.4,
+    "fark": -3.1,
+    "beklenenDeger": -0.04,
+    "beklenenGol": 3.7
    },
    "neden": "gurultu esigini gecemedi"
-  },
-  {
-   "ev": "Hearts",
-   "deplasman": "Aberdeen",
-   "lig": "Scotland Premiership",
-   "tarih": "2026-12-02",
-   "saat": "22:45",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 15,
-   "n": 24,
-   "yuzde": 63,
-   "neden": "oran bulunamadi"
-  },
-  {
-   "ev": "St Johnstone",
-   "deplasman": "St Mirren",
-   "lig": "Scotland Premiership",
-   "tarih": "2026-12-02",
-   "saat": "22:45",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 15,
-   "n": 21,
-   "yuzde": 71,
-   "neden": "oran bulunamadi"
-  },
-  {
-   "ev": "Benfica B",
-   "deplasman": "AVS",
-   "lig": "Portugal Segunda Liga",
-   "tarih": "2026-12-02",
-   "saat": "21:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 13,
-   "n": 23,
-   "yuzde": 57,
-   "neden": "oran bulunamadi"
   },
   {
    "ev": "Bayern Munich",
@@ -1241,26 +1512,282 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 9,
-   "n": 11,
-   "yuzde": 82,
+   "k": 10,
+   "n": 13,
+   "yuzde": 77,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Falkirk",
-   "deplasman": "Motherwell",
-   "lig": "Scotland Premiership",
-   "tarih": "2026-12-02",
-   "saat": "22:45",
-   "etiket": "MS X",
+   "ev": "Al Hilal Riyadh",
+   "deplasman": "Al Draih",
+   "lig": "Saudi Arabia Premier League",
+   "tarih": "2026-12-03",
+   "saat": "20:30",
+   "etiket": "MS 1",
    "kural": {
     "tip": "ms",
-    "secim": "X"
+    "secim": "1"
+   },
+   "k": 8,
+   "n": 10,
+   "yuzde": 80,
+   "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Leeds",
+   "deplasman": "Ipswich",
+   "lig": "England Premier League",
+   "tarih": "2026-12-05",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 8,
+   "n": 10,
+   "yuzde": 80,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Ferencvarosi TC",
+   "deplasman": "Kispest Honved",
+   "lig": "Hungary NB I",
+   "tarih": "2026-12-03",
+   "saat": "19:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
    },
    "k": 7,
-   "n": 14,
-   "yuzde": 50,
+   "n": 10,
+   "yuzde": 70,
+   "oran": 1.22,
+   "macId": "2ZfAbYLU",
+   "basabas": 82,
+   "fark": -12,
+   "esik": 14.9,
+   "model": {
+    "kaynak": "Hungarian League",
+    "macSayisi": {
+     "ev": 14,
+     "deplasman": 14
+    },
+    "yuzde": 62.1,
+    "fark": -19.8,
+    "beklenenDeger": -0.242,
+    "beklenenGol": 2.79
+   },
+   "neden": "gurultu esigini gecemedi"
+  },
+  {
+   "ev": "HNK Rijeka",
+   "deplasman": "Dinamo Zagreb",
+   "lig": "Croatia HNL",
+   "tarih": "2026-12-03",
+   "saat": "20:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 6,
+   "n": 9,
+   "yuzde": 67,
    "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Middlesbrough",
+   "deplasman": "Derby",
+   "lig": "England Championship",
+   "tarih": "2026-12-05",
+   "saat": "15:30",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 6,
+   "n": 6,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Aston Villa",
+   "deplasman": "Crystal Palace",
+   "lig": "England Premier League",
+   "tarih": "2026-12-05",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 6,
+   "n": 10,
+   "yuzde": 60,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Napoli",
+   "deplasman": "Lecce",
+   "lig": "Italy Serie A",
+   "tarih": "2026-12-05",
+   "saat": "22:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 6,
+   "n": 6,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Bayer Leverkusen",
+   "deplasman": "Borussia Mgladbach",
+   "lig": "Germany Bundesliga I",
+   "tarih": "2026-12-05",
+   "saat": "17:30",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 5,
+   "n": 5,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Celtic",
+   "deplasman": "St Johnstone",
+   "lig": "Scotland Premiership",
+   "tarih": "2026-12-05",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 5,
+   "n": 5,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Barcelona",
+   "deplasman": "Celta Vigo",
+   "lig": "Spain Primera Liga",
+   "tarih": "2026-12-05",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 5,
+   "n": 5,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Al Shabab Riyadh",
+   "deplasman": "Al Ittifaq Dammam",
+   "lig": "Saudi Arabia Premier League",
+   "tarih": "2026-12-03",
+   "saat": "17:40",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 7,
+   "yuzde": 57,
+   "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Hapoel Beer Sheva",
+   "deplasman": "Bnei Sakhnin",
+   "lig": "Israel Premier League",
+   "tarih": "2026-12-03",
+   "saat": "20:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 6,
+   "yuzde": 67,
+   "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Toulouse",
+   "deplasman": "PSG",
+   "lig": "France Ligue 1",
+   "tarih": "2026-12-04",
+   "saat": "22:45",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 4,
+   "n": 4,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Monza",
+   "deplasman": "Como",
+   "lig": "Italy Serie A",
+   "tarih": "2026-12-05",
+   "saat": "17:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 4,
+   "n": 4,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "SC Freiburg",
+   "deplasman": "TSG Hoffenheim",
+   "lig": "Germany Bundesliga I",
+   "tarih": "2026-12-05",
+   "saat": "17:30",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 4,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Bournemouth",
+   "deplasman": "Hull",
+   "lig": "England Premier League",
+   "tarih": "2026-12-05",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 8,
+   "yuzde": 50,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   }
  ]
 }
