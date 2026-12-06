@@ -1,0 +1,409 @@
+{
+ "calisti": "2026-12-06T22:15:25.071Z",
+ "tsi": "2026-12-07 01:15",
+ "erkenOrneklem": true,
+ "kaynaklar": {
+  "soccerbase 2026-12-07": "ACILDI",
+  "soccerbase 2026-12-06": "ACILDI",
+  "betexplorer": "ACILDI (2. denemede)",
+  "olbg": "ACILDI"
+ },
+ "taranmisGun": 167,
+ "yeniSkor": 50,
+ "toplamSkor": 12464,
+ "oranMacSayisi": 3,
+ "gencMacAyiklandi": 0,
+ "kalabalikSayisi": 20,
+ "modelliLig": 94,
+ "modelliTakim": 1974,
+ "genelTablo": "12464 mac",
+ "bultenSayisi": 3,
+ "tahminSayisi": 0,
+ "elenenSayisi": 20,
+ "bulten": [
+  {
+   "macId": "QgVDkrJq",
+   "saat": "00:30",
+   "lig": "Liga Pro",
+   "ulke": "Ecuador",
+   "ev": "Barcelona SC",
+   "deplasman": "Macara",
+   "oran": {
+    "ev": 1.98,
+    "beraberlik": 3.27,
+    "deplasman": 3.53
+   },
+   "marj": 9.41,
+   "basladi": true,
+   "ima": {
+    "ev": 0.4615929076142376,
+    "beraberlik": 0.2794966229590796,
+    "deplasman": 0.25891046942668283
+   }
+  },
+  {
+   "macId": "zDrbtcsn",
+   "saat": "01:00",
+   "lig": "Liga Profesional",
+   "ulke": "Argentina",
+   "ev": "River Plate",
+   "deplasman": "Independiente",
+   "oran": {
+    "ev": 1.41,
+    "beraberlik": 4.38,
+    "deplasman": 7.77
+   },
+   "marj": 6.62,
+   "basladi": true,
+   "ima": {
+    "ev": 0.6651656141708738,
+    "beraberlik": 0.21412865661665118,
+    "deplasman": 0.12070572921247516
+   }
+  },
+  {
+   "macId": "tWjQhW3d",
+   "saat": "01:00",
+   "lig": "Primera Nacional",
+   "ulke": "Argentina",
+   "ev": "Atletico Atlanta",
+   "deplasman": "Deportivo Madryn",
+   "oran": {
+    "ev": 2.01,
+    "beraberlik": 2.98,
+    "deplasman": 3.7
+   },
+   "marj": 10.34,
+   "basladi": true,
+   "ima": {
+    "ev": 0.4509095072956881,
+    "beraberlik": 0.30413694955178955,
+    "deplasman": 0.24495354315252235
+   }
+  }
+ ],
+ "tahminler": [],
+ "elenenler": [
+  {
+   "ev": "Hibernian",
+   "deplasman": "Rangers",
+   "lig": "Scotland Premiership",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 8,
+   "n": 10,
+   "yuzde": 80,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Sevilla",
+   "deplasman": "Malaga",
+   "lig": "Spain Primera Liga",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 6,
+   "n": 8,
+   "yuzde": 75,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Vancouver Whitecaps",
+   "deplasman": "San Jose",
+   "lig": "MLS",
+   "tarih": "2026-12-08",
+   "saat": "02:30",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 5,
+   "n": 12,
+   "yuzde": 42,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Rosario Central",
+   "deplasman": "Boca Juniors",
+   "lig": "Argentina Superliga",
+   "tarih": "2026-12-08",
+   "saat": "04:00",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 4,
+   "n": 4,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Guiseley",
+   "deplasman": "Notts County",
+   "lig": "England FA Cup",
+   "tarih": "2026-12-08",
+   "saat": "22:30",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 4,
+   "n": 8,
+   "yuzde": 50,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Villarreal",
+   "deplasman": "Sabah",
+   "lig": "Champions League",
+   "tarih": "2026-12-08",
+   "saat": "20:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 5,
+   "yuzde": 80,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Venezia",
+   "deplasman": "Sassuolo",
+   "lig": "Italy Serie A",
+   "tarih": "2026-12-08",
+   "saat": "20:30",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 3,
+   "n": 4,
+   "yuzde": 75,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Man Utd",
+   "deplasman": "RB Leipzig",
+   "lig": "Champions League",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 3,
+   "n": 4,
+   "yuzde": 75,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Bayern Munich",
+   "deplasman": "Slavia Prague",
+   "lig": "Champions League",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 3,
+   "n": 3,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Liverpool",
+   "deplasman": "Leeds",
+   "lig": "England Premier League",
+   "tarih": "2026-12-12",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 3,
+   "n": 4,
+   "yuzde": 75,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Abha",
+   "deplasman": "Al Kholood",
+   "lig": "Saudi Arabia Premier League",
+   "tarih": "2026-12-08",
+   "saat": "16:40",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 2,
+   "n": 3,
+   "yuzde": 67,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Panetolikos",
+   "deplasman": "Atromitos Athinon",
+   "lig": "Greece Super League 1",
+   "tarih": "2026-12-08",
+   "saat": "20:00",
+   "etiket": "2,5 ALT",
+   "kural": {
+    "tip": "au",
+    "secim": "alt",
+    "esik": 2.5
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Dinamo Bucharest",
+   "deplasman": "Otelul Galati",
+   "lig": "Romania Liga I",
+   "tarih": "2026-12-08",
+   "saat": "21:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Wisla Plock",
+   "deplasman": "Slask Wroclaw",
+   "lig": "Poland Ekstraklasa",
+   "tarih": "2026-12-08",
+   "saat": "21:00",
+   "etiket": "KG VAR",
+   "kural": {
+    "tip": "kg",
+    "secim": "var"
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "PSV Reserves",
+   "deplasman": "De Graafschap",
+   "lig": "Netherlands Eerste Divisie",
+   "tarih": "2026-12-08",
+   "saat": "22:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Fiorentina",
+   "deplasman": "Cagliari",
+   "lig": "Italy Serie A",
+   "tarih": "2026-12-08",
+   "saat": "22:45",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 2,
+   "n": 4,
+   "yuzde": 50,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Alverca",
+   "deplasman": "Moreirense",
+   "lig": "Portugal Primeira Liga",
+   "tarih": "2026-12-08",
+   "saat": "23:15",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 2,
+   "n": 5,
+   "yuzde": 40,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Maidenhead Utd",
+   "deplasman": "Truro City",
+   "lig": "England National League South",
+   "tarih": "2026-12-08",
+   "saat": "22:45",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Liverpool",
+   "deplasman": "FC Porto",
+   "lig": "Champions League",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Rennes",
+   "deplasman": "Dinamo Zagreb",
+   "lig": "Europa League",
+   "tarih": "2026-12-10",
+   "saat": "20:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 2,
+   "n": 2,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  }
+ ]
+}
