@@ -1,70 +1,431 @@
 {
- "calisti": "2026-12-22T20:41:47.263Z",
- "tsi": "2026-12-22 23:41",
- "erkenOrneklem": false,
+ "calisti": "2026-12-23T02:39:52.053Z",
+ "tsi": "2026-12-23 05:39",
+ "erkenOrneklem": true,
  "kaynaklar": {
+  "soccerbase 2026-12-23": "ACILDI",
   "soccerbase 2026-12-22": "ACILDI",
-  "soccerbase 2026-12-21": "ACILDI",
   "betexplorer": "ACILDI",
   "olbg": "ACILDI"
  },
- "taranmisGun": 182,
- "yeniSkor": 0,
- "toplamSkor": 13390,
- "oranMacSayisi": 1,
+ "taranmisGun": 183,
+ "yeniSkor": 11,
+ "toplamSkor": 13401,
+ "oranMacSayisi": 19,
  "gencMacAyiklandi": 0,
  "kalabalikSayisi": 20,
  "modelliLig": 95,
  "modelliTakim": 2022,
- "genelTablo": "13390 mac",
- "bultenSayisi": 1,
- "tahminSayisi": 0,
- "elenenSayisi": 20,
+ "genelTablo": "13401 mac",
+ "bultenSayisi": 19,
+ "tahminSayisi": 1,
+ "elenenSayisi": 19,
  "bulten": [
   {
-   "macId": "29kJUOpC",
-   "saat": "23:45",
-   "lig": "Liga Portugal",
-   "ulke": "Portugal",
-   "ev": "Sporting CP",
-   "deplasman": "Estoril",
+   "macId": "hfvKpN2L",
+   "saat": "12:30",
+   "lig": "Emperors Cup",
+   "ulke": "Japan",
+   "ev": "Machida",
+   "deplasman": "Kashiwa Reysol",
    "oran": {
-    "ev": 1.19,
-    "beraberlik": 7.13,
-    "deplasman": 11.75
+    "ev": 2.25,
+    "beraberlik": 3.25,
+    "deplasman": 2.85
    },
-   "marj": 6.57,
+   "marj": 10.3,
    "basladi": false,
    "ima": {
-    "ev": 0.7885334515509951,
-    "beraberlik": 0.13160656484511699,
-    "deplasman": 0.079859983603888
+    "ev": 0.4029363784665579,
+    "beraberlik": 0.27895595432300163,
+    "deplasman": 0.3181076672104404
+   }
+  },
+  {
+   "macId": "0zUcLzAj",
+   "saat": "12:30",
+   "lig": "Emperors Cup",
+   "ulke": "Japan",
+   "ev": "Sanfrecce Hiroshima",
+   "deplasman": "Gamba Osaka",
+   "oran": {
+    "ev": 1.68,
+    "beraberlik": 3.68,
+    "deplasman": 4.1
+   },
+   "marj": 11.09,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5358258991988181,
+    "beraberlik": 0.2446161713733735,
+    "deplasman": 0.2195579294278084
+   }
+  },
+  {
+   "macId": "8d1IuEWF",
+   "saat": "13:00",
+   "lig": "Emperors Cup",
+   "ulke": "Japan",
+   "ev": "Shimizu S-Pulse",
+   "deplasman": "Kashima Antlers",
+   "oran": {
+    "ev": 4.35,
+    "beraberlik": 3.6,
+    "deplasman": 1.67
+   },
+   "marj": 10.65,
+   "basladi": false,
+   "ima": {
+    "ev": 0.20776527914571563,
+    "beraberlik": 0.25104971230107304,
+    "deplasman": 0.5411850085532114
+   }
+  },
+  {
+   "macId": "fZAOJW9d",
+   "saat": "13:00",
+   "lig": "Emperors Cup",
+   "ulke": "Japan",
+   "ev": "Yokohama FC",
+   "deplasman": "Yokohama F. Marinos",
+   "oran": {
+    "ev": 2.99,
+    "beraberlik": 3.28,
+    "deplasman": 2.13
+   },
+   "marj": 10.88,
+   "basladi": false,
+   "ima": {
+    "ev": 0.30162807665905367,
+    "beraberlik": 0.2749597406129788,
+    "deplasman": 0.4234121827279674
+   }
+  },
+  {
+   "macId": "hbziwA1e",
+   "saat": "13:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Bandirmaspor",
+   "deplasman": "Genclerbirligi",
+   "oran": {
+    "ev": 7.63,
+    "beraberlik": 5.63,
+    "deplasman": 1.25
+   },
+   "marj": 10.87,
+   "basladi": false,
+   "ima": {
+    "ev": 0.11821393236231331,
+    "beraberlik": 0.16020822449812622,
+    "deplasman": 0.7215778431395605
+   }
+  },
+  {
+   "macId": "l2oDph9L",
+   "saat": "15:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Sivasspor",
+   "deplasman": "Samsunspor",
+   "oran": {
+    "ev": 21,
+    "beraberlik": 13,
+    "deplasman": 1.05
+   },
+   "marj": 7.69,
+   "basladi": false,
+   "ima": {
+    "ev": 0.04421768707482993,
+    "beraberlik": 0.07142857142857144,
+    "deplasman": 0.8843537414965986
+   }
+  },
+  {
+   "macId": "6ag1JncK",
+   "saat": "16:00",
+   "lig": "Greek Cup",
+   "ulke": "Greece",
+   "ev": "Aris",
+   "deplasman": "Niki Volos",
+   "oran": {
+    "ev": 1.13,
+    "beraberlik": 7.25,
+    "deplasman": 14
+   },
+   "marj": 9.43,
+   "basladi": false,
+   "ima": {
+    "ev": 0.8086843939846629,
+    "beraberlik": 0.12604322278657504,
+    "deplasman": 0.06527238322876207
+   }
+  },
+  {
+   "macId": "UmyKOAn2",
+   "saat": "16:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Erzurumspor",
+   "deplasman": "Antalyaspor",
+   "oran": {
+    "ev": 1.31,
+    "beraberlik": 5.88,
+    "deplasman": 6
+   },
+   "marj": 10.01,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6939035615662394,
+    "beraberlik": 0.15459416082513158,
+    "deplasman": 0.15150227760862894
+   }
+  },
+  {
+   "macId": "x8mItq8m",
+   "saat": "17:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Karagumruk",
+   "deplasman": "Rizespor",
+   "oran": {
+    "ev": 4.63,
+    "beraberlik": 4.25,
+    "deplasman": 1.52
+   },
+   "marj": 10.92,
+   "basladi": false,
+   "ima": {
+    "ev": 0.19472435652040235,
+    "beraberlik": 0.2121350048681089,
+    "deplasman": 0.5931406386114888
+   }
+  },
+  {
+   "macId": "xrpXDQKs",
+   "saat": "18:00",
+   "lig": "Greek Cup",
+   "ulke": "Greece",
+   "ev": "Kifisia",
+   "deplasman": "Kalamata",
+   "oran": {
+    "ev": 2.2,
+    "beraberlik": 3.25,
+    "deplasman": 2.87
+   },
+   "marj": 11.07,
+   "basladi": false,
+   "ima": {
+    "ev": 0.40925344975100364,
+    "beraberlik": 0.27703310444683327,
+    "deplasman": 0.31371344580216304
+   }
+  },
+  {
+   "macId": "026Feq5D",
+   "saat": "18:00",
+   "lig": "Greek Cup",
+   "ulke": "Greece",
+   "ev": "OFI Crete",
+   "deplasman": "Asteras Tripolis",
+   "oran": {
+    "ev": 2,
+    "beraberlik": 3.25,
+    "deplasman": 3.2
+   },
+   "marj": 12.02,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4463519313304721,
+    "beraberlik": 0.27467811158798283,
+    "deplasman": 0.27896995708154504
+   }
+  },
+  {
+   "macId": "QintWhfS",
+   "saat": "19:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Alanyaspor",
+   "deplasman": "Trabzon FK",
+   "oran": {
+    "ev": 1.29,
+    "beraberlik": 5.5,
+    "deplasman": 6.5
+   },
+   "marj": 11.09,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6978333008003124,
+    "beraberlik": 0.1636736287331642,
+    "deplasman": 0.13849307046652357
+   }
+  },
+  {
+   "macId": "Sl87c5z1",
+   "saat": "20:00",
+   "lig": "Greek Cup",
+   "ulke": "Greece",
+   "ev": "PAOK",
+   "deplasman": "AEL Larissa",
+   "oran": {
+    "ev": 1.13,
+    "beraberlik": 8,
+    "deplasman": 12
+   },
+   "marj": 9.33,
+   "basladi": false,
+   "ima": {
+    "ev": 0.8094435075885329,
+    "beraberlik": 0.11433389544688027,
+    "deplasman": 0.07622259696458684
+   }
+  },
+  {
+   "macId": "WjfWDgYq",
+   "saat": "20:30",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Galatasaray",
+   "deplasman": "Musspor",
+   "oran": {
+    "ev": 1.13,
+    "beraberlik": 7,
+    "deplasman": 15
+   },
+   "marj": 9.45,
+   "basladi": false,
+   "ima": {
+    "ev": 0.8085630679192978,
+    "beraberlik": 0.1305251809641152,
+    "deplasman": 0.060911751116587094
+   }
+  },
+  {
+   "macId": "6mHtqB2E",
+   "saat": "21:00",
+   "lig": "Super League",
+   "ulke": "Greece",
+   "ev": "Olympiacos Piraeus",
+   "deplasman": "AEK Athens",
+   "oran": {
+    "ev": 1.83,
+    "beraberlik": 3.68,
+    "deplasman": 3.95
+   },
+   "marj": 7.14,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5100547740439105,
+    "beraberlik": 0.25364136861422726,
+    "deplasman": 0.23630385734186232
+   }
+  },
+  {
+   "macId": "bRmkMppA",
+   "saat": "21:00",
+   "lig": "Liga Portugal 2",
+   "ulke": "Portugal",
+   "ev": "Portimonense",
+   "deplasman": "Lusitania FC",
+   "oran": {
+    "ev": 2.25,
+    "beraberlik": 3.05,
+    "deplasman": 2.85
+   },
+   "marj": 12.32,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3956981905087061,
+    "beraberlik": 0.29190850119494716,
+    "deplasman": 0.31239330829634687
+   }
+  },
+  {
+   "macId": "0Gs9ABO9",
+   "saat": "22:30",
+   "lig": "Championship",
+   "ulke": "Scotland",
+   "ev": "Arbroath",
+   "deplasman": "Inverness",
+   "oran": {
+    "ev": 3.78,
+    "beraberlik": 3.5,
+    "deplasman": 1.75
+   },
+   "marj": 12.17,
+   "basladi": false,
+   "ima": {
+    "ev": 0.23584905660377364,
+    "beraberlik": 0.25471698113207547,
+    "deplasman": 0.5094339622641509
+   }
+  },
+  {
+   "macId": "YTuH8kgM",
+   "saat": "22:45",
+   "lig": "Championship",
+   "ulke": "Scotland",
+   "ev": "Ayr",
+   "deplasman": "Morton",
+   "oran": {
+    "ev": 1.64,
+    "beraberlik": 3.5,
+    "deplasman": 4.35
+   },
+   "marj": 12.54,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5418342289761202,
+    "beraberlik": 0.2538880387202392,
+    "deplasman": 0.20427773230364074
+   }
+  },
+  {
+   "macId": "Wh1dKOEM",
+   "saat": "23:15",
+   "lig": "Liga Portugal 2",
+   "ulke": "Portugal",
+   "ev": "Tondela",
+   "deplasman": "Benfica B",
+   "oran": {
+    "ev": 1.88,
+    "beraberlik": 3.3,
+    "deplasman": 3.45
+   },
+   "marj": 12.48,
+   "basladi": false,
+   "ima": {
+    "ev": 0.47289719626168225,
+    "beraberlik": 0.26940809968847357,
+    "deplasman": 0.2576947040498443
    }
   }
  ],
- "tahminler": [],
- "elenenler": [
+ "tahminler": [
   {
-   "ev": "Sporting",
-   "deplasman": "Estoril",
-   "lig": "Portugal Primeira Liga",
-   "tarih": "2026-12-22",
-   "saat": "23:45",
-   "etiket": "MS 1",
+   "ev": "Arbroath",
+   "deplasman": "Inverness CT",
+   "lig": "Scotland Championship",
+   "tarih": "2026-12-23",
+   "saat": "22:30",
+   "etiket": "MS 2",
    "kural": {
     "tip": "ms",
-    "secim": "1"
+    "secim": "2"
    },
-   "k": 42,
-   "n": 48,
-   "yuzde": 88,
-   "oran": 1.19,
-   "macId": "29kJUOpC",
-   "basabas": 84,
-   "fark": 3.5,
-   "esik": 5,
-   "neden": "gurultu esigini gecemedi"
-  },
+   "k": 7,
+   "n": 9,
+   "yuzde": 78,
+   "oran": 1.75,
+   "macId": "0Gs9ABO9",
+   "basabas": 57.1,
+   "fark": 20.6,
+   "esik": 14.8,
+   "durum": "bekliyor"
+  }
+ ],
+ "elenenler": [
   {
    "ev": "Olympiacos",
    "deplasman": "AEK Athens",
@@ -76,10 +437,26 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 6,
-   "n": 9,
-   "yuzde": 67,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 10,
+   "n": 16,
+   "yuzde": 63,
+   "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Ross County",
+   "deplasman": "Montrose",
+   "lig": "Scotland League One",
+   "tarih": "2026-12-23",
+   "saat": "22:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 10,
+   "n": 12,
+   "yuzde": 83,
+   "neden": "oran bulunamadi"
   },
   {
    "ev": "Stranraer",
@@ -92,10 +469,26 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 5,
-   "n": 5,
+   "k": 9,
+   "n": 9,
    "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Elgin",
+   "deplasman": "Forfar",
+   "lig": "Scotland League Two",
+   "tarih": "2026-12-23",
+   "saat": "22:45",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 7,
+   "n": 8,
+   "yuzde": 88,
+   "neden": "oran bulunamadi"
   },
   {
    "ev": "Aston Villa",
@@ -103,14 +496,30 @@
    "lig": "England Premier League",
    "tarih": "2026-12-26",
    "saat": "15:30",
-   "etiket": "MS 1",
+   "etiket": "MS X",
    "kural": {
     "tip": "ms",
-    "secim": "1"
+    "secim": "X"
    },
-   "k": 5,
-   "n": 9,
-   "yuzde": 56,
+   "k": 7,
+   "n": 13,
+   "yuzde": 54,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Ipswich",
+   "deplasman": "Brentford",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 6,
+   "n": 7,
+   "yuzde": 86,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -124,21 +533,122 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 5,
-   "n": 7,
-   "yuzde": 71,
+   "k": 6,
+   "n": 8,
+   "yuzde": 75,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Ross County",
-   "deplasman": "Montrose",
-   "lig": "Scotland League One",
+   "ev": "Ayr",
+   "deplasman": "Morton",
+   "lig": "Scotland Championship",
    "tarih": "2026-12-23",
    "saat": "22:45",
    "etiket": "MS 1",
    "kural": {
     "tip": "ms",
     "secim": "1"
+   },
+   "k": 5,
+   "n": 7,
+   "yuzde": 71,
+   "oran": 1.64,
+   "macId": "YTuH8kgM",
+   "basabas": 61,
+   "fark": 10.5,
+   "esik": 17.8,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 26,
+     "deplasman": 24
+    },
+    "yuzde": 64.2,
+    "fark": 3.2,
+    "beklenenDeger": 0.053,
+    "beklenenGol": 2.57
+   },
+   "neden": "erken-orneklem"
+  },
+  {
+   "ev": "Everton",
+   "deplasman": "Sunderland",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 5,
+   "n": 9,
+   "yuzde": 56,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Fulham",
+   "deplasman": "Brighton",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 5,
+   "n": 8,
+   "yuzde": 63,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Portimonense",
+   "deplasman": "Lusitania Lourosa",
+   "lig": "Portugal Segunda Liga",
+   "tarih": "2026-12-23",
+   "saat": "21:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 11,
+   "yuzde": 36,
+   "oran": 2.25,
+   "macId": "bRmkMppA",
+   "basabas": 44.4,
+   "fark": -8.1,
+   "esik": 14.7,
+   "neden": "erken-orneklem"
+  },
+  {
+   "ev": "QPR",
+   "deplasman": "Bristol City",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 4,
+   "n": 4,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Tottenham",
+   "deplasman": "Bournemouth",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
    },
    "k": 4,
    "n": 5,
@@ -157,24 +667,8 @@
     "secim": "1"
    },
    "k": 4,
-   "n": 6,
-   "yuzde": 67,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Portimonense",
-   "deplasman": "Lusitania Lourosa",
-   "lig": "Portugal Segunda Liga",
-   "tarih": "2026-12-23",
-   "saat": "21:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 3,
    "n": 8,
-   "yuzde": 38,
+   "yuzde": 50,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -183,23 +677,22 @@
    "lig": "Scotland League One",
    "tarih": "2026-12-23",
    "saat": "22:45",
-   "etiket": "2,5 ÜST",
+   "etiket": "MS 1",
    "kural": {
-    "tip": "au",
-    "secim": "ust",
-    "esik": 2.5
+    "tip": "ms",
+    "secim": "1"
    },
    "k": 3,
-   "n": 3,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "n": 5,
+   "yuzde": 60,
+   "neden": "oran bulunamadi"
   },
   {
-   "ev": "QPR",
-   "deplasman": "Bristol City",
-   "lig": "England Championship",
+   "ev": "Club Brugge",
+   "deplasman": "Charleroi",
+   "lig": "Belgium First Division A",
    "tarih": "2026-12-26",
-   "saat": "18:00",
+   "saat": "15:30",
    "etiket": "MS 1",
    "kural": {
     "tip": "ms",
@@ -227,38 +720,6 @@
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Ipswich",
-   "deplasman": "Brentford",
-   "lig": "England Premier League",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 3,
-   "n": 4,
-   "yuzde": 75,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Everton",
-   "deplasman": "Sunderland",
-   "lig": "England Premier League",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 3,
-   "n": 5,
-   "yuzde": 60,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
    "ev": "Leicester",
    "deplasman": "AFC Wimbledon",
    "lig": "England League One",
@@ -275,99 +736,19 @@
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Arbroath",
-   "deplasman": "Inverness CT",
-   "lig": "Scotland Championship",
-   "tarih": "2026-12-23",
-   "saat": "22:30",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 2,
-   "n": 3,
-   "yuzde": 67,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Ayr",
-   "deplasman": "Morton",
-   "lig": "Scotland Championship",
-   "tarih": "2026-12-23",
-   "saat": "22:45",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 2,
-   "n": 2,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Elgin",
-   "deplasman": "Forfar",
-   "lig": "Scotland League Two",
-   "tarih": "2026-12-23",
-   "saat": "22:45",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 2,
-   "n": 2,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Tondela",
-   "deplasman": "Benfica B",
-   "lig": "Portugal Segunda Liga",
-   "tarih": "2026-12-23",
-   "saat": "23:15",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 2,
-   "n": 4,
-   "yuzde": 50,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Club Brugge",
-   "deplasman": "Charleroi",
-   "lig": "Belgium First Division A",
-   "tarih": "2026-12-26",
-   "saat": "15:30",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 2,
-   "n": 2,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Sheff Utd",
-   "deplasman": "Middlesbrough",
+   "ev": "West Ham",
+   "deplasman": "Norwich",
    "lig": "England Championship",
    "tarih": "2026-12-26",
-   "saat": "15:30",
-   "etiket": "MS 2",
+   "saat": "18:00",
+   "etiket": "MS 1",
    "kural": {
     "tip": "ms",
-    "secim": "2"
+    "secim": "1"
    },
-   "k": 2,
-   "n": 4,
-   "yuzde": 50,
+   "k": 3,
+   "n": 5,
+   "yuzde": 60,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   }
  ]
