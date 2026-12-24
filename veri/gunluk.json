@@ -1,26 +1,207 @@
 {
- "calisti": "2026-12-23T20:28:04.410Z",
- "tsi": "2026-12-23 23:28",
- "erkenOrneklem": false,
+ "calisti": "2026-12-24T02:49:50.846Z",
+ "tsi": "2026-12-24 05:49",
+ "erkenOrneklem": true,
  "kaynaklar": {
+  "soccerbase 2026-12-24": "ACILDI",
   "soccerbase 2026-12-23": "ACILDI",
-  "soccerbase 2026-12-22": "ACILDI",
-  "betexplorer": "ACILDI",
+  "betexplorer": "ACILDI (4. denemede)",
   "olbg": "ACILDI"
  },
- "taranmisGun": 183,
- "yeniSkor": 1,
- "toplamSkor": 13402,
- "oranMacSayisi": 0,
+ "taranmisGun": 184,
+ "yeniSkor": 9,
+ "toplamSkor": 13411,
+ "oranMacSayisi": 9,
  "gencMacAyiklandi": 0,
  "kalabalikSayisi": 20,
  "modelliLig": 95,
  "modelliTakim": 2022,
- "genelTablo": "13402 mac",
- "bultenSayisi": 0,
+ "genelTablo": "13411 mac",
+ "bultenSayisi": 9,
  "tahminSayisi": 0,
  "elenenSayisi": 20,
- "bulten": [],
+ "bulten": [
+  {
+   "macId": "vylYXEPF",
+   "saat": "13:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Gaziantep",
+   "deplasman": "Balikesirspor",
+   "oran": {
+    "ev": 1.14,
+    "beraberlik": 7.5,
+    "deplasman": 13
+   },
+   "marj": 8.74,
+   "basladi": false,
+   "ima": {
+    "ev": 0.8066517746339043,
+    "beraberlik": 0.12261106974435344,
+    "deplasman": 0.07073715562174238
+   }
+  },
+  {
+   "macId": "0OwaylW7",
+   "saat": "15:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Keciorengucu",
+   "deplasman": "Kocaelispor",
+   "oran": {
+    "ev": 3.2,
+    "beraberlik": 4.33,
+    "deplasman": 1.75
+   },
+   "marj": 11.49,
+   "basladi": false,
+   "ima": {
+    "ev": 0.28030036806184916,
+    "beraberlik": 0.207150387482198,
+    "deplasman": 0.5125492444559527
+   }
+  },
+  {
+   "macId": "dfT5nEv9",
+   "saat": "17:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Goztepe",
+   "deplasman": "Corum",
+   "oran": {
+    "ev": 1.38,
+    "beraberlik": 4.33,
+    "deplasman": 6.25
+   },
+   "marj": 11.56,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6495587201082978,
+    "beraberlik": 0.20701871449179002,
+    "deplasman": 0.14342256539991213
+   }
+  },
+  {
+   "macId": "6NkQZze3",
+   "saat": "19:00",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Trabzonspor",
+   "deplasman": "Sebat Spor Kulubu",
+   "oran": {
+    "ev": 1.1,
+    "beraberlik": 9.5,
+    "deplasman": 19
+   },
+   "marj": 6.7,
+   "basladi": false,
+   "ima": {
+    "ev": 0.852017937219731,
+    "beraberlik": 0.09865470852017938,
+    "deplasman": 0.04932735426008969
+   }
+  },
+  {
+   "macId": "KOAlAJtQ",
+   "saat": "20:00",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "H. Akko",
+   "deplasman": "M. Nazareth",
+   "oran": {
+    "ev": 2.55,
+    "beraberlik": 3.25,
+    "deplasman": 2.3
+   },
+   "marj": 13.46,
+   "basladi": false,
+   "ima": {
+    "ev": 0.34562478326205065,
+    "beraberlik": 0.2711825222517628,
+    "deplasman": 0.3831926944861866
+   }
+  },
+  {
+   "macId": "UH2K9qnp",
+   "saat": "20:00",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "Hapoel Azor",
+   "deplasman": "Kiryat Gat",
+   "oran": {
+    "ev": 4.5,
+    "beraberlik": 3.6,
+    "deplasman": 1.61
+   },
+   "marj": 12.11,
+   "basladi": false,
+   "ima": {
+    "ev": 0.19821483533394893,
+    "beraberlik": 0.24776854416743618,
+    "deplasman": 0.554016620498615
+   }
+  },
+  {
+   "macId": "zF5S7NGd",
+   "saat": "20:00",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "Ironi Nesher",
+   "deplasman": "Maccabi Bnei Raina",
+   "oran": {
+    "ev": 3.7,
+    "beraberlik": 4.1,
+    "deplasman": 1.65
+   },
+   "marj": 12.02,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2412624821683309,
+    "beraberlik": 0.2177246790299572,
+    "deplasman": 0.5410128388017118
+   }
+  },
+  {
+   "macId": "QLgaHzlg",
+   "saat": "20:00",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "M. Ironi Kiryat Malachi",
+   "deplasman": "Ironi Tiberias",
+   "oran": {
+    "ev": 3.75,
+    "beraberlik": 3.4,
+    "deplasman": 1.8
+   },
+   "marj": 11.63,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2388758782201405,
+    "beraberlik": 0.26346604215456676,
+    "deplasman": 0.49765807962529274
+   }
+  },
+  {
+   "macId": "IokYx17C",
+   "saat": "20:30",
+   "lig": "Turkish Cup",
+   "ulke": "Turkey",
+   "ev": "Besiktas",
+   "deplasman": "Eskisehirspor",
+   "oran": {
+    "ev": 1.05,
+    "beraberlik": 15,
+    "deplasman": 34
+   },
+   "marj": 4.85,
+   "basladi": false,
+   "ima": {
+    "ev": 0.9083622762489982,
+    "beraberlik": 0.06358535933742988,
+    "deplasman": 0.028052364413572006
+   }
+  }
+ ],
  "tahminler": [],
  "elenenler": [
   {
@@ -34,8 +215,8 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 11,
-   "n": 19,
+   "k": 14,
+   "n": 24,
    "yuzde": 58,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
@@ -50,25 +231,9 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 7,
-   "n": 7,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Wolverhampton",
-   "deplasman": "Swansea",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 7,
+   "k": 9,
    "n": 10,
-   "yuzde": 70,
+   "yuzde": 90,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -82,9 +247,9 @@
     "tip": "ms",
     "secim": "2"
    },
-   "k": 7,
-   "n": 9,
-   "yuzde": 78,
+   "k": 9,
+   "n": 11,
+   "yuzde": 82,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -98,9 +263,9 @@
     "tip": "ms",
     "secim": "2"
    },
-   "k": 6,
-   "n": 10,
-   "yuzde": 60,
+   "k": 8,
+   "n": 12,
+   "yuzde": 67,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -114,25 +279,25 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 6,
-   "n": 12,
-   "yuzde": 50,
+   "k": 8,
+   "n": 15,
+   "yuzde": 53,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Western Sydney Wanderers",
-   "deplasman": "Newcastle Jets",
-   "lig": "Australia A League",
+   "ev": "Wolverhampton",
+   "deplasman": "Swansea",
+   "lig": "England Championship",
    "tarih": "2026-12-26",
-   "saat": "11:40",
+   "saat": "18:00",
    "etiket": "MS 1",
    "kural": {
     "tip": "ms",
     "secim": "1"
    },
-   "k": 5,
-   "n": 5,
-   "yuzde": 100,
+   "k": 8,
+   "n": 11,
+   "yuzde": 73,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -146,25 +311,25 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 5,
-   "n": 9,
-   "yuzde": 56,
+   "k": 7,
+   "n": 12,
+   "yuzde": 58,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "West Ham",
-   "deplasman": "Norwich",
-   "lig": "England Championship",
+   "ev": "Western Sydney Wanderers",
+   "deplasman": "Newcastle Jets",
+   "lig": "Australia A League",
    "tarih": "2026-12-26",
-   "saat": "18:00",
+   "saat": "11:40",
    "etiket": "MS 1",
    "kural": {
     "tip": "ms",
     "secim": "1"
    },
-   "k": 5,
+   "k": 6,
    "n": 7,
-   "yuzde": 71,
+   "yuzde": 86,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -178,14 +343,14 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 4,
-   "n": 7,
-   "yuzde": 57,
+   "k": 6,
+   "n": 10,
+   "yuzde": 60,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "QPR",
-   "deplasman": "Bristol City",
+   "ev": "West Ham",
+   "deplasman": "Norwich",
    "lig": "England Championship",
    "tarih": "2026-12-26",
    "saat": "18:00",
@@ -194,8 +359,56 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 4,
-   "n": 4,
+   "k": 6,
+   "n": 8,
+   "yuzde": 75,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Hull",
+   "deplasman": "Liverpool",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "20:30",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 6,
+   "n": 12,
+   "yuzde": 50,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Sheff Utd",
+   "deplasman": "Middlesbrough",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "15:30",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 5,
+   "n": 9,
+   "yuzde": 56,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Lincoln City",
+   "deplasman": "West Brom",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 5,
+   "n": 5,
    "yuzde": 100,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
@@ -203,6 +416,22 @@
    "ev": "Celtic",
    "deplasman": "Motherwell",
    "lig": "Scotland Premiership",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 5,
+   "n": 5,
+   "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Leicester",
+   "deplasman": "AFC Wimbledon",
+   "lig": "England League One",
    "tarih": "2026-12-26",
    "saat": "18:00",
    "etiket": "MS 1",
@@ -232,9 +461,9 @@
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Leicester",
-   "deplasman": "AFC Wimbledon",
-   "lig": "England League One",
+   "ev": "QPR",
+   "deplasman": "Bristol City",
+   "lig": "England Championship",
    "tarih": "2026-12-26",
    "saat": "18:00",
    "etiket": "MS 1",
@@ -243,40 +472,40 @@
     "secim": "1"
    },
    "k": 4,
-   "n": 4,
-   "yuzde": 100,
+   "n": 5,
+   "yuzde": 80,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Hull",
-   "deplasman": "Liverpool",
+   "ev": "Newcastle",
+   "deplasman": "Man City",
    "lig": "England Premier League",
    "tarih": "2026-12-26",
-   "saat": "20:30",
-   "etiket": "MS 1",
+   "saat": "23:00",
+   "etiket": "MS X",
    "kural": {
     "tip": "ms",
-    "secim": "1"
+    "secim": "X"
    },
    "k": 4,
-   "n": 9,
-   "yuzde": 44,
+   "n": 6,
+   "yuzde": 67,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Sheff Utd",
-   "deplasman": "Middlesbrough",
-   "lig": "England Championship",
+   "ev": "Eastleigh",
+   "deplasman": "Worthing",
+   "lig": "England National League",
    "tarih": "2026-12-26",
    "saat": "15:30",
-   "etiket": "MS 2",
+   "etiket": "MS X",
    "kural": {
     "tip": "ms",
-    "secim": "2"
+    "secim": "X"
    },
    "k": 3,
-   "n": 6,
-   "yuzde": 50,
+   "n": 4,
+   "yuzde": 75,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -291,56 +520,8 @@
     "secim": "1"
    },
    "k": 3,
-   "n": 3,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Lincoln City",
-   "deplasman": "West Brom",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 3,
-   "n": 3,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Eastleigh",
-   "deplasman": "Worthing",
-   "lig": "England National League",
-   "tarih": "2026-12-26",
-   "saat": "15:30",
-   "etiket": "MS X",
-   "kural": {
-    "tip": "ms",
-    "secim": "X"
-   },
-   "k": 2,
-   "n": 2,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Hemel Hempstead",
-   "deplasman": "Chesham",
-   "lig": "England National League South",
-   "tarih": "2026-12-26",
-   "saat": "17:00",
-   "etiket": "MS X",
-   "kural": {
-    "tip": "ms",
-    "secim": "X"
-   },
-   "k": 2,
-   "n": 2,
-   "yuzde": 100,
+   "n": 5,
+   "yuzde": 60,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   }
  ]
