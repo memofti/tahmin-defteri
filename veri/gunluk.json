@@ -1,14 +1,14 @@
 {
- "calisti": "2026-12-24T20:28:08.828Z",
- "tsi": "2026-12-24 23:28",
- "erkenOrneklem": false,
+ "calisti": "2026-12-25T02:40:17.570Z",
+ "tsi": "2026-12-25 05:40",
+ "erkenOrneklem": true,
  "kaynaklar": {
+  "soccerbase 2026-12-25": "ACILDI",
   "soccerbase 2026-12-24": "ACILDI",
-  "soccerbase 2026-12-23": "ACILDI",
-  "betexplorer": "ACILDI",
+  "betexplorer": "AG HATASI (4 denemede de alinamadi)",
   "olbg": "ACILDI"
  },
- "taranmisGun": 184,
+ "taranmisGun": 185,
  "yeniSkor": 0,
  "toplamSkor": 13411,
  "oranMacSayisi": 0,
@@ -34,9 +34,9 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 22,
-   "n": 42,
-   "yuzde": 52,
+   "k": 24,
+   "n": 47,
+   "yuzde": 51,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -50,40 +50,8 @@
     "tip": "ms",
     "secim": "2"
    },
-   "k": 18,
-   "n": 23,
-   "yuzde": 78,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Fulham",
-   "deplasman": "Brighton",
-   "lig": "England Premier League",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 15,
-   "n": 24,
-   "yuzde": 63,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Western Sydney Wanderers",
-   "deplasman": "Newcastle Jets",
-   "lig": "Australia A League",
-   "tarih": "2026-12-26",
-   "saat": "11:40",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 14,
-   "n": 18,
+   "k": 21,
+   "n": 27,
    "yuzde": 78,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
@@ -98,9 +66,41 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 14,
-   "n": 15,
-   "yuzde": 93,
+   "k": 17,
+   "n": 19,
+   "yuzde": 89,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Western Sydney Wanderers",
+   "deplasman": "Newcastle Jets",
+   "lig": "Australia A League",
+   "tarih": "2026-12-26",
+   "saat": "11:40",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 15,
+   "n": 20,
+   "yuzde": 75,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Fulham",
+   "deplasman": "Brighton",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 15,
+   "n": 27,
+   "yuzde": 56,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -114,9 +114,9 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 14,
-   "n": 17,
-   "yuzde": 82,
+   "k": 15,
+   "n": 18,
+   "yuzde": 83,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -130,9 +130,9 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 14,
-   "n": 29,
-   "yuzde": 48,
+   "k": 15,
+   "n": 32,
+   "yuzde": 47,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -146,9 +146,9 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 12,
-   "n": 20,
-   "yuzde": 60,
+   "k": 13,
+   "n": 23,
+   "yuzde": 57,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -162,9 +162,9 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 12,
-   "n": 21,
-   "yuzde": 57,
+   "k": 13,
+   "n": 22,
+   "yuzde": 59,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -195,8 +195,24 @@
     "secim": "2"
    },
    "k": 9,
-   "n": 17,
-   "yuzde": 53,
+   "n": 19,
+   "yuzde": 47,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "QPR",
+   "deplasman": "Bristol City",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 9,
+   "n": 11,
+   "yuzde": 82,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -216,15 +232,15 @@
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "QPR",
-   "deplasman": "Bristol City",
+   "ev": "Lincoln City",
+   "deplasman": "West Brom",
    "lig": "England Championship",
    "tarih": "2026-12-26",
    "saat": "18:00",
-   "etiket": "MS 1",
+   "etiket": "MS 2",
    "kural": {
     "tip": "ms",
-    "secim": "1"
+    "secim": "2"
    },
    "k": 8,
    "n": 10,
@@ -248,19 +264,35 @@
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
-   "ev": "Lincoln City",
-   "deplasman": "West Brom",
-   "lig": "England Championship",
+   "ev": "Leicester",
+   "deplasman": "AFC Wimbledon",
+   "lig": "England League One",
    "tarih": "2026-12-26",
    "saat": "18:00",
-   "etiket": "MS 2",
+   "etiket": "MS 1",
    "kural": {
     "tip": "ms",
-    "secim": "2"
+    "secim": "1"
    },
    "k": 7,
    "n": 7,
    "yuzde": 100,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Stoke",
+   "deplasman": "Wrexham",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 7,
+   "n": 10,
+   "yuzde": 70,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -275,8 +307,8 @@
     "secim": "1"
    },
    "k": 7,
-   "n": 9,
-   "yuzde": 78,
+   "n": 10,
+   "yuzde": 70,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -291,24 +323,8 @@
     "secim": "1"
    },
    "k": 6,
-   "n": 9,
-   "yuzde": 67,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Leicester",
-   "deplasman": "AFC Wimbledon",
-   "lig": "England League One",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 6,
-   "n": 6,
-   "yuzde": 100,
+   "n": 10,
+   "yuzde": 60,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -325,22 +341,6 @@
    "k": 5,
    "n": 5,
    "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Stoke",
-   "deplasman": "Wrexham",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 5,
-   "n": 7,
-   "yuzde": 71,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   }
  ]
