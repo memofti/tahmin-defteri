@@ -1,28 +1,1688 @@
 {
- "calisti": "2026-12-25T20:25:09.042Z",
- "tsi": "2026-12-25 23:25",
- "erkenOrneklem": false,
+ "calisti": "2026-12-26T02:27:56.452Z",
+ "tsi": "2026-12-26 05:27",
+ "erkenOrneklem": true,
  "kaynaklar": {
+  "soccerbase 2026-12-26": "ACILDI",
   "soccerbase 2026-12-25": "ACILDI",
-  "soccerbase 2026-12-24": "ACILDI",
   "betexplorer": "ACILDI",
   "olbg": "ACILDI"
  },
- "taranmisGun": 185,
+ "taranmisGun": 186,
  "yeniSkor": 0,
  "toplamSkor": 13411,
- "oranMacSayisi": 0,
+ "oranMacSayisi": 83,
  "gencMacAyiklandi": 0,
  "kalabalikSayisi": 20,
  "modelliLig": 95,
  "modelliTakim": 2022,
  "genelTablo": "13411 mac",
- "bultenSayisi": 0,
- "tahminSayisi": 0,
- "elenenSayisi": 20,
- "bulten": [],
- "tahminler": [],
- "elenenler": [
+ "bultenSayisi": 83,
+ "tahminSayisi": 15,
+ "elenenSayisi": 5,
+ "bulten": [
+  {
+   "macId": "GfWwGOGE",
+   "saat": "11:40",
+   "lig": "A-League",
+   "ulke": "Australia",
+   "ev": "WS Wanderers",
+   "deplasman": "Newcastle Jets",
+   "oran": {
+    "ev": 1.67,
+    "beraberlik": 4.33,
+    "deplasman": 4.05
+   },
+   "marj": 7.67,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5561651829463609,
+    "beraberlik": 0.21450250704859644,
+    "deplasman": 0.22933231000504262
+   }
+  },
+  {
+   "macId": "pxPx7cf4",
+   "saat": "15:00",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Barry",
+   "deplasman": "Penybont",
+   "oran": {
+    "ev": 4.2,
+    "beraberlik": 3.7,
+    "deplasman": 1.63
+   },
+   "marj": 12.19,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2122321145793011,
+    "beraberlik": 0.24091213006299045,
+    "deplasman": 0.5468557553577085
+   }
+  },
+  {
+   "macId": "trVrmRq2",
+   "saat": "15:30",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Aston Villa",
+   "deplasman": "Leeds",
+   "oran": {
+    "ev": 2.13,
+    "beraberlik": 3.5,
+    "deplasman": 3.25
+   },
+   "marj": 6.29,
+   "basladi": false,
+   "ima": {
+    "ev": 0.44170468886515873,
+    "beraberlik": 0.268808853509368,
+    "deplasman": 0.28948645762547326
+   }
+  },
+  {
+   "macId": "byV0ADwf",
+   "saat": "15:30",
+   "lig": "Jupiler Pro League",
+   "ulke": "Belgium",
+   "ev": "Club Brugge KV",
+   "deplasman": "Charleroi",
+   "oran": {
+    "ev": 1.35,
+    "beraberlik": 5.25,
+    "deplasman": 7.38
+   },
+   "marj": 6.67,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6944108395838373,
+    "beraberlik": 0.17856278732155817,
+    "deplasman": 0.1270263730946044
+   }
+  },
+  {
+   "macId": "GCq3Pjvo",
+   "saat": "15:30",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Bolton",
+   "deplasman": "Burnley",
+   "oran": {
+    "ev": 2.25,
+    "beraberlik": 3.65,
+    "deplasman": 2.78
+   },
+   "marj": 7.81,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4122366897560381,
+    "beraberlik": 0.2541185073838591,
+    "deplasman": 0.33364480286010284
+   }
+  },
+  {
+   "macId": "WMEUaXFc",
+   "saat": "15:30",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Sheffield Utd",
+   "deplasman": "Middlesbrough",
+   "oran": {
+    "ev": 3.28,
+    "beraberlik": 3.4,
+    "deplasman": 2.13
+   },
+   "marj": 6.85,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2853382925407007,
+    "beraberlik": 0.27526752927455833,
+    "deplasman": 0.43939417818474097
+   }
+  },
+  {
+   "macId": "Y1Xca6he",
+   "saat": "15:45",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Trefelin",
+   "deplasman": "Briton Ferry",
+   "oran": {
+    "ev": 4.2,
+    "beraberlik": 3.75,
+    "deplasman": 1.63
+   },
+   "marj": 11.83,
+   "basladi": false,
+   "ima": {
+    "ev": 0.21291603532054965,
+    "beraberlik": 0.23846595955901562,
+    "deplasman": 0.5486180051204347
+   }
+  },
+  {
+   "macId": "I11ragYO",
+   "saat": "16:00",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "Sakhnin",
+   "deplasman": "H. Beer Sheva",
+   "oran": {
+    "ev": 3.9,
+    "beraberlik": 3.6,
+    "deplasman": 1.7
+   },
+   "marj": 12.24,
+   "basladi": false,
+   "ima": {
+    "ev": 0.22844344904815234,
+    "beraberlik": 0.24748040313549832,
+    "deplasman": 0.5240761478163494
+   }
+  },
+  {
+   "macId": "6RRA6gzf",
+   "saat": "17:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Ballinamallard",
+   "deplasman": "Moyola",
+   "oran": {
+    "ev": 2.1,
+    "beraberlik": 3.3,
+    "deplasman": 2.9
+   },
+   "marj": 12.4,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4236387782204515,
+    "beraberlik": 0.2695883134130146,
+    "deplasman": 0.30677290836653387
+   }
+  },
+  {
+   "macId": "IkNp5yPG",
+   "saat": "17:30",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Caernarfon",
+   "deplasman": "Airbus",
+   "oran": {
+    "ev": 1.46,
+    "beraberlik": 4.4,
+    "deplasman": 5
+   },
+   "marj": 11.22,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6158324935617512,
+    "beraberlik": 0.20434441831821742,
+    "deplasman": 0.17982308812003137
+   }
+  },
+  {
+   "macId": "QFQh3FgT",
+   "saat": "17:30",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Cambrian United",
+   "deplasman": "Cardiff Metropolitan",
+   "oran": {
+    "ev": 2.85,
+    "beraberlik": 3.4,
+    "deplasman": 2.1
+   },
+   "marj": 12.12,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3129520052596975,
+    "beraberlik": 0.26232741617356997,
+    "deplasman": 0.42472057856673234
+   }
+  },
+  {
+   "macId": "fVGOcgHj",
+   "saat": "17:30",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Connahs Q.",
+   "deplasman": "TNS",
+   "oran": {
+    "ev": 5,
+    "beraberlik": 3.9,
+    "deplasman": 1.51
+   },
+   "marj": 11.87,
+   "basladi": false,
+   "ima": {
+    "ev": 0.17878502686784664,
+    "beraberlik": 0.22921157290749572,
+    "deplasman": 0.5920034002246578
+   }
+  },
+  {
+   "macId": "nP3ALd9c",
+   "saat": "17:30",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Haverfordwest",
+   "deplasman": "Ammanford",
+   "oran": {
+    "ev": 1.29,
+    "beraberlik": 5,
+    "deplasman": 7.25
+   },
+   "marj": 11.31,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6964122760674318,
+    "beraberlik": 0.17967436722539742,
+    "deplasman": 0.12391335670717064
+   }
+  },
+  {
+   "macId": "fk7IJzvA",
+   "saat": "17:30",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Holywell",
+   "deplasman": "Flint",
+   "oran": {
+    "ev": 4.1,
+    "beraberlik": 3.8,
+    "deplasman": 1.63
+   },
+   "marj": 12.06,
+   "basladi": false,
+   "ima": {
+    "ev": 0.21766173524967494,
+    "beraberlik": 0.23484555645359662,
+    "deplasman": 0.5474927082967284
+   }
+  },
+  {
+   "macId": "0lZk1SNr",
+   "saat": "17:30",
+   "lig": "Cymru Premier",
+   "ulke": "Wales",
+   "ev": "Llandudno",
+   "deplasman": "Colwyn Bay",
+   "oran": {
+    "ev": 4.4,
+    "beraberlik": 3.7,
+    "deplasman": 1.6
+   },
+   "marj": 12.25,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2024623803009576,
+    "beraberlik": 0.240766073871409,
+    "deplasman": 0.5567715458276334
+   }
+  },
+  {
+   "macId": "CpC83nUr",
+   "saat": "18:00",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Everton",
+   "deplasman": "Sunderland",
+   "oran": {
+    "ev": 1.87,
+    "beraberlik": 3.4,
+    "deplasman": 4.35
+   },
+   "marj": 5.88,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5050798258345428,
+    "beraberlik": 0.2777939042089986,
+    "deplasman": 0.21712626995645867
+   }
+  },
+  {
+   "macId": "pCPF1Qbe",
+   "saat": "18:00",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Fulham",
+   "deplasman": "Brighton",
+   "oran": {
+    "ev": 4.21,
+    "beraberlik": 3.63,
+    "deplasman": 1.84
+   },
+   "marj": 5.65,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2248290858660491,
+    "beraberlik": 0.2607521904947842,
+    "deplasman": 0.5144187236391666
+   }
+  },
+  {
+   "macId": "pWF9N7LE",
+   "saat": "18:00",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Ipswich",
+   "deplasman": "Brentford",
+   "oran": {
+    "ev": 4.68,
+    "beraberlik": 4.13,
+    "deplasman": 1.65
+   },
+   "marj": 6.19,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2012260482092078,
+    "beraberlik": 0.22802370596103932,
+    "deplasman": 0.570750245829753
+   }
+  },
+  {
+   "macId": "fP7eE3r1",
+   "saat": "18:00",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Tottenham",
+   "deplasman": "Bournemouth",
+   "oran": {
+    "ev": 2.2,
+    "beraberlik": 3.53,
+    "deplasman": 3.07
+   },
+   "marj": 6.36,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4273793138805305,
+    "beraberlik": 0.26635537975557144,
+    "deplasman": 0.30626530636389815
+   }
+  },
+  {
+   "macId": "25PXOChm",
+   "saat": "18:00",
+   "lig": "Jupiler Pro League",
+   "ulke": "Belgium",
+   "ev": "Kortrijk",
+   "deplasman": "Cercle Brugge KSV",
+   "oran": {
+    "ev": 2.5,
+    "beraberlik": 3.6,
+    "deplasman": 2.58
+   },
+   "marj": 6.54,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3754547659471259,
+    "beraberlik": 0.26073247635217073,
+    "deplasman": 0.3638127577007033
+   }
+  },
+  {
+   "macId": "ADHVsafC",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Blackburn",
+   "deplasman": "Birmingham",
+   "oran": {
+    "ev": 3.4,
+    "beraberlik": 3.45,
+    "deplasman": 2.08
+   },
+   "marj": 6.47,
+   "basladi": false,
+   "ima": {
+    "ev": 0.27623373623835557,
+    "beraberlik": 0.27223034875664026,
+    "deplasman": 0.45153591500500423
+   }
+  },
+  {
+   "macId": "GEENOXSa",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Cardiff",
+   "deplasman": "Millwall",
+   "oran": {
+    "ev": 2.05,
+    "beraberlik": 3.83,
+    "deplasman": 3.15
+   },
+   "marj": 6.64,
+   "basladi": false,
+   "ima": {
+    "ev": 0.45744781693745623,
+    "beraberlik": 0.2448480482302311,
+    "deplasman": 0.29770413483231273
+   }
+  },
+  {
+   "macId": "86WlmfWi",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Charlton",
+   "deplasman": "Southampton",
+   "oran": {
+    "ev": 3.8,
+    "beraberlik": 3.7,
+    "deplasman": 1.86
+   },
+   "marj": 7.11,
+   "basladi": false,
+   "ima": {
+    "ev": 0.24569796501249558,
+    "beraberlik": 0.2523384505533738,
+    "deplasman": 0.5019635844341307
+   }
+  },
+  {
+   "macId": "fNUdoY04",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Lincoln",
+   "deplasman": "West Brom",
+   "oran": {
+    "ev": 4.1,
+    "beraberlik": 3.35,
+    "deplasman": 1.91
+   },
+   "marj": 6.6,
+   "basladi": false,
+   "ima": {
+    "ev": 0.22880795294033507,
+    "beraberlik": 0.28003361404638016,
+    "deplasman": 0.49115843301328466
+   }
+  },
+  {
+   "macId": "2mY4qCVG",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Portsmouth",
+   "deplasman": "Watford",
+   "oran": {
+    "ev": 1.9,
+    "beraberlik": 3.45,
+    "deplasman": 4
+   },
+   "marj": 6.62,
+   "basladi": false,
+   "ima": {
+    "ev": 0.49365050974780894,
+    "beraberlik": 0.27186549812198174,
+    "deplasman": 0.23448399213020926
+   }
+  },
+  {
+   "macId": "z1WCsj0T",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Preston",
+   "deplasman": "Derby",
+   "oran": {
+    "ev": 2.58,
+    "beraberlik": 3.3,
+    "deplasman": 2.68
+   },
+   "marj": 6.38,
+   "basladi": false,
+   "ima": {
+    "ev": 0.36436446334107875,
+    "beraberlik": 0.2848667622484798,
+    "deplasman": 0.35076877441044146
+   }
+  },
+  {
+   "macId": "6qNrxUNj",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "QPR",
+   "deplasman": "Bristol City",
+   "oran": {
+    "ev": 1.62,
+    "beraberlik": 4.05,
+    "deplasman": 5.03
+   },
+   "marj": 6.3,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5806972985453706,
+    "beraberlik": 0.23227891941814827,
+    "deplasman": 0.18702378203648118
+   }
+  },
+  {
+   "macId": "lSCVMBcC",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Stoke",
+   "deplasman": "Wrexham",
+   "oran": {
+    "ev": 2.2,
+    "beraberlik": 3.1,
+    "deplasman": 3.5
+   },
+   "marj": 6.28,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4276704769412692,
+    "beraberlik": 0.303508080409933,
+    "deplasman": 0.26882144264879776
+   }
+  },
+  {
+   "macId": "4zDxbBpA",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "West Ham",
+   "deplasman": "Norwich",
+   "oran": {
+    "ev": 1.7,
+    "beraberlik": 4.05,
+    "deplasman": 4.45
+   },
+   "marj": 5.99,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5550080837631842,
+    "beraberlik": 0.23296635614750943,
+    "deplasman": 0.21202556008930634
+   }
+  },
+  {
+   "macId": "dhGwLkSO",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "England",
+   "ev": "Wolves",
+   "deplasman": "Swansea",
+   "oran": {
+    "ev": 1.54,
+    "beraberlik": 4.25,
+    "deplasman": 5.5
+   },
+   "marj": 6.65,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6088825214899712,
+    "beraberlik": 0.22063037249283665,
+    "deplasman": 0.17048710601719197
+   }
+  },
+  {
+   "macId": "xYSuJdAb",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Bradford City",
+   "deplasman": "Stockport County",
+   "oran": {
+    "ev": 3.2,
+    "beraberlik": 3.35,
+    "deplasman": 2.15
+   },
+   "marj": 7.61,
+   "basladi": false,
+   "ima": {
+    "ev": 0.29039411349662336,
+    "beraberlik": 0.27739139199677454,
+    "deplasman": 0.4322144945066022
+   }
+  },
+  {
+   "macId": "AoRmHzuB",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Burton",
+   "deplasman": "Sheffield Wed",
+   "oran": {
+    "ev": 3.4,
+    "beraberlik": 3.55,
+    "deplasman": 1.98
+   },
+   "marj": 8.09,
+   "basladi": false,
+   "ima": {
+    "ev": 0.27211490070070843,
+    "beraberlik": 0.26061708799504474,
+    "deplasman": 0.46726801130424683
+   }
+  },
+  {
+   "macId": "GpgLbSOq",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Doncaster",
+   "deplasman": "Wigan",
+   "oran": {
+    "ev": 2.13,
+    "beraberlik": 3.4,
+    "deplasman": 3.2
+   },
+   "marj": 7.61,
+   "basladi": false,
+   "ima": {
+    "ev": 0.43628197930868556,
+    "beraberlik": 0.27331782821397066,
+    "deplasman": 0.29040019247734383
+   }
+  },
+  {
+   "macId": "OAdTd6gd",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Huddersfield",
+   "deplasman": "Blackpool",
+   "oran": {
+    "ev": 1.3,
+    "beraberlik": 5.38,
+    "deplasman": 8
+   },
+   "marj": 8.01,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7121818843697256,
+    "beraberlik": 0.17208855942019397,
+    "deplasman": 0.11572955621008044
+   }
+  },
+  {
+   "macId": "G4qFK9o3",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Leicester",
+   "deplasman": "AFC Wimbledon",
+   "oran": {
+    "ev": 1.28,
+    "beraberlik": 5.63,
+    "deplasman": 8.63
+   },
+   "marj": 7.47,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7269167874781006,
+    "beraberlik": 0.16526704937335146,
+    "deplasman": 0.10781616314854794
+   }
+  },
+  {
+   "macId": "2LsNImGF",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Luton",
+   "deplasman": "Bromley",
+   "oran": {
+    "ev": 1.24,
+    "beraberlik": 6.13,
+    "deplasman": 9.25
+   },
+   "marj": 7.77,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7483137289059396,
+    "beraberlik": 0.15137178202991275,
+    "deplasman": 0.10031448906414758
+   }
+  },
+  {
+   "macId": "6HW0B58k",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Mansfield",
+   "deplasman": "Barnsley",
+   "oran": {
+    "ev": 1.94,
+    "beraberlik": 3.73,
+    "deplasman": 3.35
+   },
+   "marj": 8.21,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4763692924702734,
+    "beraberlik": 0.24776311726335934,
+    "deplasman": 0.2758675902663672
+   }
+  },
+  {
+   "macId": "AooVGRpS",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "MK Dons",
+   "deplasman": "Leyton Orient",
+   "oran": {
+    "ev": 1.7,
+    "beraberlik": 3.83,
+    "deplasman": 4.35
+   },
+   "marj": 7.92,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5450574975872279,
+    "beraberlik": 0.24193152634420031,
+    "deplasman": 0.2130109760685718
+   }
+  },
+  {
+   "macId": "Esz99qw2",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Notts County",
+   "deplasman": "Cambridge Utd",
+   "oran": {
+    "ev": 1.84,
+    "beraberlik": 3.45,
+    "deplasman": 4
+   },
+   "marj": 8.33,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5016722408026756,
+    "beraberlik": 0.2675585284280937,
+    "deplasman": 0.23076923076923078
+   }
+  },
+  {
+   "macId": "QVtfXnV8",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Oxford Utd",
+   "deplasman": "Plymouth",
+   "oran": {
+    "ev": 1.73,
+    "beraberlik": 3.75,
+    "deplasman": 4.17
+   },
+   "marj": 8.45,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5329918095647105,
+    "beraberlik": 0.2458868881458531,
+    "deplasman": 0.22112130228943624
+   }
+  },
+  {
+   "macId": "bqu2VQaL",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Peterborough",
+   "deplasman": "Wycombe",
+   "oran": {
+    "ev": 2.65,
+    "beraberlik": 3.6,
+    "deplasman": 2.34
+   },
+   "marj": 8.25,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3486033519553073,
+    "beraberlik": 0.25661080074487896,
+    "deplasman": 0.3947858472998138
+   }
+  },
+  {
+   "macId": "URVXP4Nr",
+   "saat": "18:00",
+   "lig": "League One",
+   "ulke": "England",
+   "ev": "Stevenage",
+   "deplasman": "Reading",
+   "oran": {
+    "ev": 3.45,
+    "beraberlik": 3.45,
+    "deplasman": 2.01
+   },
+   "marj": 7.72,
+   "basladi": false,
+   "ima": {
+    "ev": 0.26907630522088355,
+    "beraberlik": 0.26907630522088355,
+    "deplasman": 0.46184738955823296
+   }
+  },
+  {
+   "macId": "zFy5J2k5",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Barnet",
+   "deplasman": "Colchester",
+   "oran": {
+    "ev": 1.45,
+    "beraberlik": 4.15,
+    "deplasman": 5.88
+   },
+   "marj": 10.07,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6265678961625861,
+    "beraberlik": 0.21892131311704813,
+    "deplasman": 0.1545107907203656
+   }
+  },
+  {
+   "macId": "ruuDHtKH",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Bristol Rovers",
+   "deplasman": "Walsall",
+   "oran": {
+    "ev": 2.4,
+    "beraberlik": 3.35,
+    "deplasman": 2.55
+   },
+   "marj": 10.73,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3762801453584406,
+    "beraberlik": 0.2695738354806739,
+    "deplasman": 0.35414601916088534
+   }
+  },
+  {
+   "macId": "GhwLFKlU",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Cheltenham",
+   "deplasman": "Port Vale",
+   "oran": {
+    "ev": 3.8,
+    "beraberlik": 3.45,
+    "deplasman": 1.82
+   },
+   "marj": 10.25,
+   "basladi": false,
+   "ima": {
+    "ev": 0.23869986694544765,
+    "beraberlik": 0.26291579547614524,
+    "deplasman": 0.4983843375784071
+   }
+  },
+  {
+   "macId": "WISTZNZo",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Chesterfield",
+   "deplasman": "Northampton",
+   "oran": {
+    "ev": 1.51,
+    "beraberlik": 3.95,
+    "deplasman": 5.25
+   },
+   "marj": 10.59,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5988391400395616,
+    "beraberlik": 0.2289233168252501,
+    "deplasman": 0.1722375431351882
+   }
+  },
+  {
+   "macId": "vqWyY14b",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Crawley",
+   "deplasman": "Gillingham",
+   "oran": {
+    "ev": 2.88,
+    "beraberlik": 3.25,
+    "deplasman": 2.23
+   },
+   "marj": 10.33,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3146995861901267,
+    "beraberlik": 0.2788722486854046,
+    "deplasman": 0.4064281651244686
+   }
+  },
+  {
+   "macId": "zsdCTEr9",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Exeter",
+   "deplasman": "Newport",
+   "oran": {
+    "ev": 2.33,
+    "beraberlik": 3.05,
+    "deplasman": 2.9
+   },
+   "marj": 10.19,
+   "basladi": false,
+   "ima": {
+    "ev": 0.38950172842768127,
+    "beraberlik": 0.29755377942180244,
+    "deplasman": 0.31294449215051634
+   }
+  },
+  {
+   "macId": "CdUqWuZA",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Fleetwood",
+   "deplasman": "Crewe",
+   "oran": {
+    "ev": 1.82,
+    "beraberlik": 3.58,
+    "deplasman": 3.7
+   },
+   "marj": 9.91,
+   "basladi": false,
+   "ima": {
+    "ev": 0.49993206419179037,
+    "beraberlik": 0.2541554069354912,
+    "deplasman": 0.2459125288727185
+   }
+  },
+  {
+   "macId": "IedHDXIq",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Oldham",
+   "deplasman": "York City",
+   "oran": {
+    "ev": 2.68,
+    "beraberlik": 3.45,
+    "deplasman": 2.25
+   },
+   "marj": 10.74,
+   "basladi": false,
+   "ima": {
+    "ev": 0.33693599843739824,
+    "beraberlik": 0.26173579009050074,
+    "deplasman": 0.40132821147210107
+   }
+  },
+  {
+   "macId": "OhaPBBmd",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Rotherham",
+   "deplasman": "Rochdale",
+   "oran": {
+    "ev": 1.86,
+    "beraberlik": 3.5,
+    "deplasman": 3.55
+   },
+   "marj": 10.5,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4865298770459707,
+    "beraberlik": 0.25855587751585873,
+    "deplasman": 0.2549142454381706
+   }
+  },
+  {
+   "macId": "GnnBZEu3",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Salford",
+   "deplasman": "Grimsby",
+   "oran": {
+    "ev": 2.2,
+    "beraberlik": 3.4,
+    "deplasman": 2.79
+   },
+   "marj": 10.71,
+   "basladi": false,
+   "ima": {
+    "ev": 0.41057825484764543,
+    "beraberlik": 0.26566828254847646,
+    "deplasman": 0.3237534626038781
+   }
+  },
+  {
+   "macId": "OCkJXhAF",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Shrewsbury",
+   "deplasman": "Swindon",
+   "oran": {
+    "ev": 1.93,
+    "beraberlik": 3.4,
+    "deplasman": 3.4
+   },
+   "marj": 10.64,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4683195592286501,
+    "beraberlik": 0.2658402203856749,
+    "deplasman": 0.2658402203856749
+   }
+  },
+  {
+   "macId": "WxgRVWvS",
+   "saat": "18:00",
+   "lig": "League Two",
+   "ulke": "England",
+   "ev": "Tranmere",
+   "deplasman": "Accrington",
+   "oran": {
+    "ev": 1.95,
+    "beraberlik": 3.35,
+    "deplasman": 3.38
+   },
+   "marj": 10.72,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4631746875830896,
+    "beraberlik": 0.2696091465035894,
+    "deplasman": 0.2672161659133209
+   }
+  },
+  {
+   "macId": "zuo5dOlU",
+   "saat": "18:00",
+   "lig": "NIFL Premiership",
+   "ulke": "Northern Ireland",
+   "ev": "Bangor FC",
+   "deplasman": "Limavady",
+   "oran": {
+    "ev": 1.83,
+    "beraberlik": 3.5,
+    "deplasman": 3.75
+   },
+   "marj": 9.88,
+   "basladi": false,
+   "ima": {
+    "ev": 0.49730036942313155,
+    "beraberlik": 0.26001705029838024,
+    "deplasman": 0.2426825802784882
+   }
+  },
+  {
+   "macId": "jiLEGRZo",
+   "saat": "18:00",
+   "lig": "NIFL Premiership",
+   "ulke": "Northern Ireland",
+   "ev": "Coleraine",
+   "deplasman": "Ballymena",
+   "oran": {
+    "ev": 1.37,
+    "beraberlik": 4.75,
+    "deplasman": 6.75
+   },
+   "marj": 8.86,
+   "basladi": false,
+   "ima": {
+    "ev": 0.670518115752601,
+    "beraberlik": 0.19339154075390808,
+    "deplasman": 0.13609034349349086
+   }
+  },
+  {
+   "macId": "OIYLE54b",
+   "saat": "18:00",
+   "lig": "NIFL Premiership",
+   "ulke": "Northern Ireland",
+   "ev": "Crusaders",
+   "deplasman": "Cliftonville",
+   "oran": {
+    "ev": 4.5,
+    "beraberlik": 3.9,
+    "deplasman": 1.62
+   },
+   "marj": 9.59,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2027729636048527,
+    "beraberlik": 0.23396880415944546,
+    "deplasman": 0.5632582322357019
+   }
+  },
+  {
+   "macId": "WrxUCqZA",
+   "saat": "18:00",
+   "lig": "NIFL Premiership",
+   "ulke": "Northern Ireland",
+   "ev": "Dungannon",
+   "deplasman": "Portadown",
+   "oran": {
+    "ev": 1.47,
+    "beraberlik": 4.33,
+    "deplasman": 5.5
+   },
+   "marj": 9.3,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6223686858259876,
+    "beraberlik": 0.21128913814415745,
+    "deplasman": 0.16634217602985488
+   }
+  },
+  {
+   "macId": "4dzxBN3N",
+   "saat": "18:00",
+   "lig": "NIFL Premiership",
+   "ulke": "Northern Ireland",
+   "ev": "Glentoran",
+   "deplasman": "Linfield",
+   "oran": {
+    "ev": 3.9,
+    "beraberlik": 3.5,
+    "deplasman": 1.8
+   },
+   "marj": 9.77,
+   "basladi": false,
+   "ima": {
+    "ev": 0.2335928809788654,
+    "beraberlik": 0.26028921023359286,
+    "deplasman": 0.5061179087875417
+   }
+  },
+  {
+   "macId": "zuR751Rp",
+   "saat": "18:00",
+   "lig": "NIFL Premiership",
+   "ulke": "Northern Ireland",
+   "ev": "Larne",
+   "deplasman": "Carrick Rangers",
+   "oran": {
+    "ev": 1.46,
+    "beraberlik": 4.33,
+    "deplasman": 5.75
+   },
+   "marj": 8.98,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6284977899394916,
+    "beraberlik": 0.2119184233976115,
+    "deplasman": 0.15958378666289702
+   }
+  },
+  {
+   "macId": "b1O28F5s",
+   "saat": "18:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Armagh",
+   "deplasman": "Loughgall",
+   "oran": {
+    "ev": 4.6,
+    "beraberlik": 4.2,
+    "deplasman": 1.5
+   },
+   "marj": 12.22,
+   "basladi": false,
+   "ima": {
+    "ev": 0.1937269372693727,
+    "beraberlik": 0.2121771217712177,
+    "deplasman": 0.5940959409594095
+   }
+  },
+  {
+   "macId": "QeOQ2BZI",
+   "saat": "18:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Glenavon",
+   "deplasman": "Annagh",
+   "oran": {
+    "ev": 1.53,
+    "beraberlik": 4.2,
+    "deplasman": 4.4
+   },
+   "marj": 11.9,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5841077185662811,
+    "beraberlik": 0.21278209747771668,
+    "deplasman": 0.20311018395600228
+   }
+  },
+  {
+   "macId": "jyuxAStn",
+   "saat": "18:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Institute",
+   "deplasman": "Strabane Athletic",
+   "oran": {
+    "ev": 1.38,
+    "beraberlik": 4.75,
+    "deplasman": 5.75
+   },
+   "marj": 10.91,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6533700137551581,
+    "beraberlik": 0.1898211829436038,
+    "deplasman": 0.15680880330123792
+   }
+  },
+  {
+   "macId": "Olwp86Bb",
+   "saat": "18:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Queens Univ.",
+   "deplasman": "Newington",
+   "oran": {
+    "ev": 2.65,
+    "beraberlik": 3.75,
+    "deplasman": 2.05
+   },
+   "marj": 13.18,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3334056163937981,
+    "beraberlik": 0.23560663558495065,
+    "deplasman": 0.4309877480212512
+   }
+  },
+  {
+   "macId": "WEth6ptB",
+   "saat": "18:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Rathfriland",
+   "deplasman": "Ards",
+   "oran": {
+    "ev": 3.25,
+    "beraberlik": 3.5,
+    "deplasman": 1.88
+   },
+   "marj": 12.53,
+   "basladi": false,
+   "ima": {
+    "ev": 0.27342613754415124,
+    "beraberlik": 0.2538956991481404,
+    "deplasman": 0.47267816330770823
+   }
+  },
+  {
+   "macId": "xCq04OAN",
+   "saat": "18:00",
+   "lig": "NIFL Championship",
+   "ulke": "Northern Ireland",
+   "ev": "Warrenpoint",
+   "deplasman": "Newry City",
+   "oran": {
+    "ev": 2.65,
+    "beraberlik": 3.5,
+    "deplasman": 2.15
+   },
+   "marj": 12.82,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3344816090676742,
+    "beraberlik": 0.253250361151239,
+    "deplasman": 0.4122680297810868
+   }
+  },
+  {
+   "macId": "l0CFnqLr",
+   "saat": "18:00",
+   "lig": "Premiership",
+   "ulke": "Scotland",
+   "ev": "Celtic",
+   "deplasman": "Motherwell",
+   "oran": {
+    "ev": 1.2,
+    "beraberlik": 7.13,
+    "deplasman": 10.25
+   },
+   "marj": 7.11,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7779824033809354,
+    "beraberlik": 0.13093672988178434,
+    "deplasman": 0.09108086673728023
+   }
+  },
+  {
+   "macId": "dQFNpNke",
+   "saat": "18:00",
+   "lig": "Premiership",
+   "ulke": "Scotland",
+   "ev": "Dundee FC",
+   "deplasman": "St. Mirren",
+   "oran": {
+    "ev": 2.5,
+    "beraberlik": 3.45,
+    "deplasman": 2.58
+   },
+   "marj": 7.75,
+   "basladi": false,
+   "ima": {
+    "ev": 0.37124624624624625,
+    "beraberlik": 0.269019019019019,
+    "deplasman": 0.35973473473473466
+   }
+  },
+  {
+   "macId": "4jJVr1K7",
+   "saat": "18:00",
+   "lig": "Premiership",
+   "ulke": "Scotland",
+   "ev": "Falkirk",
+   "deplasman": "Dundee Utd",
+   "oran": {
+    "ev": 2.5,
+    "beraberlik": 3.6,
+    "deplasman": 2.48
+   },
+   "marj": 8.1,
+   "basladi": false,
+   "ima": {
+    "ev": 0.37002652519893897,
+    "beraberlik": 0.2569628647214854,
+    "deplasman": 0.3730106100795756
+   }
+  },
+  {
+   "macId": "0fAfaM4l",
+   "saat": "18:00",
+   "lig": "Premiership",
+   "ulke": "Scotland",
+   "ev": "St Johnstone",
+   "deplasman": "Aberdeen",
+   "oran": {
+    "ev": 2.33,
+    "beraberlik": 3.55,
+    "deplasman": 2.78
+   },
+   "marj": 7.06,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4008871593434046,
+    "beraberlik": 0.26311748768172755,
+    "deplasman": 0.3359953529748679
+   }
+  },
+  {
+   "macId": "4CWn3TGq",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "Scotland",
+   "ev": "Dunfermline",
+   "deplasman": "Raith",
+   "oran": {
+    "ev": 1.6,
+    "beraberlik": 3.6,
+    "deplasman": 4.88
+   },
+   "marj": 10.77,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5642343268242549,
+    "beraberlik": 0.25077081192189105,
+    "deplasman": 0.18499486125385406
+   }
+  },
+  {
+   "macId": "Cxze17od",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "Scotland",
+   "ev": "Livingston",
+   "deplasman": "Stenhousemuir",
+   "oran": {
+    "ev": 1.34,
+    "beraberlik": 4.38,
+    "deplasman": 7.5
+   },
+   "marj": 10.79,
+   "basladi": false,
+   "ima": {
+    "ev": 0.673580866612534,
+    "beraberlik": 0.20607268521935979,
+    "deplasman": 0.1203464481681061
+   }
+  },
+  {
+   "macId": "4WMtPAw3",
+   "saat": "18:00",
+   "lig": "Championship",
+   "ulke": "Scotland",
+   "ev": "Partick Thistle",
+   "deplasman": "Queen's Park",
+   "oran": {
+    "ev": 1.25,
+    "beraberlik": 5.25,
+    "deplasman": 8.75
+   },
+   "marj": 10.48,
+   "basladi": false,
+   "ima": {
+    "ev": 0.7241379310344828,
+    "beraberlik": 0.17241379310344826,
+    "deplasman": 0.10344827586206895
+   }
+  },
+  {
+   "macId": "IeAYImPc",
+   "saat": "18:30",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "Maccabi Haifa",
+   "deplasman": "H. Raanana",
+   "oran": {
+    "ev": 1.29,
+    "beraberlik": 5.25,
+    "deplasman": 7
+   },
+   "marj": 10.85,
+   "basladi": false,
+   "ima": {
+    "ev": 0.6993006993006993,
+    "beraberlik": 0.1718281718281718,
+    "deplasman": 0.12887112887112886
+   }
+  },
+  {
+   "macId": "08ivT5xH",
+   "saat": "19:15",
+   "lig": "Serie B",
+   "ulke": "Italy",
+   "ev": "Avellino",
+   "deplasman": "Juve Stabia",
+   "oran": {
+    "ev": 1.8,
+    "beraberlik": 3.6,
+    "deplasman": 4.17
+   },
+   "marj": 7.31,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5176908752327747,
+    "beraberlik": 0.25884543761638734,
+    "deplasman": 0.223463687150838
+   }
+  },
+  {
+   "macId": "vil9LuWa",
+   "saat": "20:00",
+   "lig": "Ligue 1",
+   "ulke": "Algeria",
+   "ev": "CR Belouizdad",
+   "deplasman": "Olympique Akbou",
+   "oran": {
+    "ev": 1.53,
+    "beraberlik": 3.25,
+    "deplasman": 6.25
+   },
+   "marj": 12.13,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5828969079560944,
+    "beraberlik": 0.27440992897625366,
+    "deplasman": 0.1426931630676519
+   }
+  },
+  {
+   "macId": "61Y88i86",
+   "saat": "20:15",
+   "lig": "Jupiler Pro League",
+   "ulke": "Belgium",
+   "ev": "Leuven",
+   "deplasman": "Westerlo",
+   "oran": {
+    "ev": 1.96,
+    "beraberlik": 3.78,
+    "deplasman": 3.4
+   },
+   "marj": 6.89,
+   "basladi": false,
+   "ima": {
+    "ev": 0.4773294509151414,
+    "beraberlik": 0.24750415973377707,
+    "deplasman": 0.2751663893510815
+   }
+  },
+  {
+   "macId": "hxTNa4T7",
+   "saat": "20:30",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Hull",
+   "deplasman": "Liverpool",
+   "oran": {
+    "ev": 5.92,
+    "beraberlik": 4.67,
+    "deplasman": 1.48
+   },
+   "marj": 5.87,
+   "basladi": false,
+   "ima": {
+    "ev": 0.15954902630679876,
+    "beraberlik": 0.20225486846600615,
+    "deplasman": 0.638196105227195
+   }
+  },
+  {
+   "macId": "UBJO4rsR",
+   "saat": "20:45",
+   "lig": "Premiership",
+   "ulke": "Scotland",
+   "ev": "Kilmarnock",
+   "deplasman": "Rangers",
+   "oran": {
+    "ev": 8.38,
+    "beraberlik": 5.88,
+    "deplasman": 1.28
+   },
+   "marj": 7.06,
+   "basladi": false,
+   "ima": {
+    "ev": 0.11145730905472165,
+    "beraberlik": 0.15884562072764752,
+    "deplasman": 0.7296970702176309
+   }
+  },
+  {
+   "macId": "bZBlF5OM",
+   "saat": "21:00",
+   "lig": "State Cup",
+   "ulke": "Israel",
+   "ev": "Beitar Jerusalem",
+   "deplasman": "SC Ashdod",
+   "oran": {
+    "ev": 1.57,
+    "beraberlik": 3.8,
+    "deplasman": 4.6
+   },
+   "marj": 11.75,
+   "basladi": false,
+   "ima": {
+    "ev": 0.5699752184687622,
+    "beraberlik": 0.2354897613147254,
+    "deplasman": 0.19453502021651234
+   }
+  },
+  {
+   "macId": "WMY1UYUP",
+   "saat": "22:45",
+   "lig": "Jupiler Pro League",
+   "ulke": "Belgium",
+   "ev": "RAAL La Louviere",
+   "deplasman": "Beveren",
+   "oran": {
+    "ev": 2.78,
+    "beraberlik": 3.45,
+    "deplasman": 2.38
+   },
+   "marj": 6.97,
+   "basladi": false,
+   "ima": {
+    "ev": 0.3362628182026669,
+    "beraberlik": 0.2709596042328736,
+    "deplasman": 0.3927775775644596
+   }
+  },
+  {
+   "macId": "futNHeoK",
+   "saat": "22:45",
+   "lig": "Jupiler Pro League",
+   "ulke": "Belgium",
+   "ev": "St. Liege",
+   "deplasman": "Royale Union SG",
+   "oran": {
+    "ev": 6.13,
+    "beraberlik": 4.3,
+    "deplasman": 1.5
+   },
+   "marj": 6.24,
+   "basladi": false,
+   "ima": {
+    "ev": 0.1535568041138939,
+    "beraberlik": 0.21890772307399295,
+    "deplasman": 0.6275354728121131
+   }
+  },
+  {
+   "macId": "MB9mGPDl",
+   "saat": "23:00",
+   "lig": "Premier League",
+   "ulke": "England",
+   "ev": "Newcastle",
+   "deplasman": "Manchester City",
+   "oran": {
+    "ev": 3.6,
+    "beraberlik": 3.87,
+    "deplasman": 1.9
+   },
+   "marj": 6.25,
+   "basladi": false,
+   "ima": {
+    "ev": 0.26144,
+    "beraberlik": 0.24319999999999997,
+    "deplasman": 0.4953599999999999
+   }
+  }
+ ],
+ "tahminler": [
   {
    "ev": "Aston Villa",
    "deplasman": "Leeds",
@@ -34,10 +1694,26 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 34,
-   "n": 71,
-   "yuzde": 48,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 39,
+   "n": 80,
+   "yuzde": 49,
+   "oran": 3.5,
+   "macId": "trVrmRq2",
+   "basabas": 28.6,
+   "fark": 20.2,
+   "esik": 5.6,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 24,
+     "deplasman": 18
+    },
+    "yuzde": 25.2,
+    "fark": -3.4,
+    "beklenenDeger": -0.119,
+    "beklenenGol": 2.8
+   },
+   "durum": "bekliyor"
   },
   {
    "ev": "Ipswich",
@@ -50,10 +1726,26 @@
     "tip": "ms",
     "secim": "2"
    },
-   "k": 32,
-   "n": 42,
+   "k": 37,
+   "n": 49,
    "yuzde": 76,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "oran": 1.65,
+   "macId": "pWF9N7LE",
+   "basabas": 60.6,
+   "fark": 14.9,
+   "esik": 6.2,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 18,
+     "deplasman": 19
+    },
+    "yuzde": 64.7,
+    "fark": 4.1,
+    "beklenenDeger": 0.067,
+    "beklenenGol": 3.64
+   },
+   "durum": "bekliyor"
   },
   {
    "ev": "Club Brugge",
@@ -66,42 +1758,15 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 26,
-   "n": 31,
-   "yuzde": 84,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Fulham",
-   "deplasman": "Brighton",
-   "lig": "England Premier League",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 23,
-   "n": 43,
-   "yuzde": 53,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Western Sydney Wanderers",
-   "deplasman": "Newcastle Jets",
-   "lig": "Australia A League",
-   "tarih": "2026-12-26",
-   "saat": "11:40",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 22,
-   "n": 30,
-   "yuzde": 73,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 31,
+   "n": 36,
+   "yuzde": 86,
+   "oran": 1.35,
+   "macId": "byV0ADwf",
+   "basabas": 74.1,
+   "fark": 12,
+   "esik": 6.1,
+   "durum": "bekliyor"
   },
   {
    "ev": "Tottenham",
@@ -114,42 +1779,26 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 22,
-   "n": 39,
-   "yuzde": 56,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Everton",
-   "deplasman": "Sunderland",
-   "lig": "England Premier League",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
+   "k": 24,
+   "n": 44,
+   "yuzde": 55,
+   "oran": 3.53,
+   "macId": "fP7eE3r1",
+   "basabas": 28.3,
+   "fark": 26.2,
+   "esik": 7.5,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 18,
+     "deplasman": 25
+    },
+    "yuzde": 26.3,
+    "fark": -2,
+    "beklenenDeger": -0.07,
+    "beklenenGol": 2.61
    },
-   "k": 21,
-   "n": 50,
-   "yuzde": 42,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Wolverhampton",
-   "deplasman": "Swansea",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 19,
-   "n": 23,
-   "yuzde": 83,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "durum": "bekliyor"
   },
   {
    "ev": "Bolton",
@@ -162,10 +1811,111 @@
     "tip": "ms",
     "secim": "X"
    },
+   "k": 21,
+   "n": 36,
+   "yuzde": 58,
+   "oran": 3.65,
+   "macId": "GCq3Pjvo",
+   "basabas": 27.4,
+   "fark": 30.9,
+   "esik": 8.2,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 23,
+     "deplasman": 24
+    },
+    "yuzde": 21.8,
+    "fark": -5.6,
+    "beklenenDeger": -0.205,
+    "beklenenGol": 3.36
+   },
+   "durum": "bekliyor"
+  },
+  {
+   "ev": "Wolverhampton",
+   "deplasman": "Swansea",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 20,
+   "n": 24,
+   "yuzde": 83,
+   "oran": 1.54,
+   "macId": "dhGwLkSO",
+   "basabas": 64.9,
+   "fark": 18.4,
+   "esik": 8,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 25,
+     "deplasman": 23
+    },
+    "yuzde": 53.1,
+    "fark": -11.8,
+    "beklenenDeger": -0.182,
+    "beklenenGol": 2.61
+   },
+   "durum": "bekliyor"
+  },
+  {
+   "ev": "QPR",
+   "deplasman": "Bristol City",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
    "k": 17,
-   "n": 31,
-   "yuzde": 55,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "n": 22,
+   "yuzde": 77,
+   "oran": 1.62,
+   "macId": "6qNrxUNj",
+   "basabas": 61.7,
+   "fark": 15.5,
+   "esik": 9.2,
+   "durum": "bekliyor"
+  },
+  {
+   "ev": "Lincoln City",
+   "deplasman": "West Brom",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 17,
+   "n": 21,
+   "yuzde": 81,
+   "oran": 1.91,
+   "macId": "fNUdoY04",
+   "basabas": 52.4,
+   "fark": 28.6,
+   "esik": 9,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 25,
+     "deplasman": 24
+    },
+    "yuzde": 54.2,
+    "fark": 1.9,
+    "beklenenDeger": 0.036,
+    "beklenenGol": 2.6
+   },
+   "durum": "bekliyor"
   },
   {
    "ev": "Hull",
@@ -179,89 +1929,25 @@
     "secim": "1"
    },
    "k": 17,
-   "n": 32,
-   "yuzde": 53,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "QPR",
-   "deplasman": "Bristol City",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
+   "n": 35,
+   "yuzde": 49,
+   "oran": 5.92,
+   "macId": "hxTNa4T7",
+   "basabas": 16.9,
+   "fark": 31.7,
+   "esik": 8.4,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 18,
+     "deplasman": 46
+    },
+    "yuzde": 35.4,
+    "fark": 18.6,
+    "beklenenDeger": 1.098,
+    "beklenenGol": 2.21
    },
-   "k": 15,
-   "n": 19,
-   "yuzde": 79,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Lincoln City",
-   "deplasman": "West Brom",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 14,
-   "n": 18,
-   "yuzde": 78,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Cardiff",
-   "deplasman": "Millwall",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 13,
-   "n": 18,
-   "yuzde": 72,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Sheff Utd",
-   "deplasman": "Middlesbrough",
-   "lig": "England Championship",
-   "tarih": "2026-12-26",
-   "saat": "15:30",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 12,
-   "n": 27,
-   "yuzde": 44,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Leicester",
-   "deplasman": "AFC Wimbledon",
-   "lig": "England League One",
-   "tarih": "2026-12-26",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 12,
-   "n": 12,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "durum": "bekliyor"
   },
   {
    "ev": "Celtic",
@@ -274,10 +1960,79 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 12,
-   "n": 13,
-   "yuzde": 92,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 15,
+   "n": 16,
+   "yuzde": 94,
+   "oran": 1.2,
+   "macId": "l0CFnqLr",
+   "basabas": 83.3,
+   "fark": 10.4,
+   "esik": 7.9,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 28,
+     "deplasman": 26
+    },
+    "yuzde": 65.9,
+    "fark": -17.4,
+    "beklenenDeger": -0.209,
+    "beklenenGol": 3.36
+   },
+   "durum": "bekliyor"
+  },
+  {
+   "ev": "Leicester",
+   "deplasman": "AFC Wimbledon",
+   "lig": "England League One",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 14,
+   "n": 14,
+   "yuzde": 100,
+   "oran": 1.28,
+   "macId": "G4qFK9o3",
+   "basabas": 78.1,
+   "fark": 21.9,
+   "esik": 6.5,
+   "durum": "bekliyor"
+  },
+  {
+   "ev": "Cardiff",
+   "deplasman": "Millwall",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 14,
+   "n": 20,
+   "yuzde": 70,
+   "oran": 2.05,
+   "macId": "GEENOXSa",
+   "basabas": 48.8,
+   "fark": 21.2,
+   "esik": 10.4,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 24,
+     "deplasman": 25
+    },
+    "yuzde": 51.6,
+    "fark": 2.8,
+    "beklenenDeger": 0.057,
+    "beklenenGol": 3.45
+   },
+   "durum": "bekliyor"
   },
   {
    "ev": "Newcastle",
@@ -290,10 +2045,26 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 12,
-   "n": 28,
-   "yuzde": 43,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 14,
+   "n": 34,
+   "yuzde": 41,
+   "oran": 3.87,
+   "macId": "MB9mGPDl",
+   "basabas": 25.8,
+   "fark": 15.3,
+   "esik": 8.5,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 19,
+     "deplasman": 25
+    },
+    "yuzde": 22.2,
+    "fark": -3.6,
+    "beklenenDeger": -0.141,
+    "beklenenGol": 3.48
+   },
+   "durum": "bekliyor"
   },
   {
    "ev": "Stoke",
@@ -306,10 +2077,26 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 11,
-   "n": 13,
-   "yuzde": 85,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 12,
+   "n": 17,
+   "yuzde": 71,
+   "oran": 2.2,
+   "macId": "lSCVMBcC",
+   "basabas": 45.5,
+   "fark": 25.1,
+   "esik": 11.3,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 24,
+     "deplasman": 23
+    },
+    "yuzde": 46.9,
+    "fark": 1.5,
+    "beklenenDeger": 0.032,
+    "beklenenGol": 2.07
+   },
+   "durum": "bekliyor"
   },
   {
    "ev": "Huddersfield",
@@ -322,15 +2109,81 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 10,
-   "n": 11,
-   "yuzde": 91,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 11,
+   "n": 12,
+   "yuzde": 92,
+   "oran": 1.3,
+   "macId": "OAdTd6gd",
+   "basabas": 76.9,
+   "fark": 14.7,
+   "esik": 10.1,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 25,
+     "deplasman": 27
+    },
+    "yuzde": 75.6,
+    "fark": -1.3,
+    "beklenenDeger": -0.017,
+    "beklenenGol": 3.42
+   },
+   "durum": "bekliyor"
+  }
+ ],
+ "elenenler": [
+  {
+   "ev": "Western Sydney Wanderers",
+   "deplasman": "Newcastle Jets",
+   "lig": "Australia A League",
+   "tarih": "2026-12-26",
+   "saat": "11:40",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 27,
+   "n": 35,
+   "yuzde": 77,
+   "neden": "oran bulunamadi"
   },
   {
-   "ev": "West Ham",
-   "deplasman": "Norwich",
-   "lig": "England Championship",
+   "ev": "Fulham",
+   "deplasman": "Brighton",
+   "lig": "England Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 26,
+   "n": 47,
+   "yuzde": 55,
+   "oran": 1.84,
+   "macId": "pCPF1Qbe",
+   "basabas": 54.3,
+   "fark": 1,
+   "esik": 7.3,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 19,
+     "deplasman": 26
+    },
+    "yuzde": 59.8,
+    "fark": 5.4,
+    "beklenenDeger": 0.1,
+    "beklenenGol": 2.34
+   },
+   "neden": "erken-orneklem"
+  },
+  {
+   "ev": "Everton",
+   "deplasman": "Sunderland",
+   "lig": "England Premier League",
    "tarih": "2026-12-26",
    "saat": "18:00",
    "etiket": "MS 1",
@@ -338,10 +2191,74 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 9,
-   "n": 13,
-   "yuzde": 69,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+   "k": 26,
+   "n": 57,
+   "yuzde": 46,
+   "oran": 1.87,
+   "macId": "CpC83nUr",
+   "basabas": 53.5,
+   "fark": -7.9,
+   "esik": 6.6,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 20,
+     "deplasman": 25
+    },
+    "yuzde": 58.5,
+    "fark": 5,
+    "beklenenDeger": 0.093,
+    "beklenenGol": 2.37
+   },
+   "neden": "erken-orneklem"
+  },
+  {
+   "ev": "Sheff Utd",
+   "deplasman": "Middlesbrough",
+   "lig": "England Championship",
+   "tarih": "2026-12-26",
+   "saat": "15:30",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 14,
+   "n": 29,
+   "yuzde": 48,
+   "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Fleetwood Town",
+   "deplasman": "Crewe",
+   "lig": "England League Two",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 10,
+   "n": 15,
+   "yuzde": 67,
+   "oran": 1.82,
+   "macId": "CdUqWuZA",
+   "basabas": 54.9,
+   "fark": 11.7,
+   "esik": 12.3,
+   "model": {
+    "kaynak": "genel",
+    "macSayisi": {
+     "ev": 29,
+     "deplasman": 27
+    },
+    "yuzde": 48.5,
+    "fark": -6.5,
+    "beklenenDeger": -0.118,
+    "beklenenGol": 2.68
+   },
+   "neden": "erken-orneklem"
   }
  ]
 }
