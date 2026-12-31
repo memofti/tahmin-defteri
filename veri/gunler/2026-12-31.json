@@ -1,166 +1,26 @@
 {
- "calisti": "2026-12-31T02:51:41.817Z",
- "tsi": "2026-12-31 05:51",
- "erkenOrneklem": true,
+ "calisti": "2026-12-31T15:50:02.422Z",
+ "tsi": "2026-12-31 18:50",
+ "erkenOrneklem": false,
  "kaynaklar": {
   "soccerbase 2026-12-31": "ACILDI",
   "soccerbase 2026-12-30": "ACILDI",
-  "betexplorer": "ACILDI (3. denemede)",
+  "betexplorer": "ACILDI",
   "olbg": "ACILDI"
  },
  "taranmisGun": 191,
- "yeniSkor": 17,
- "toplamSkor": 13687,
- "oranMacSayisi": 9,
+ "yeniSkor": 4,
+ "toplamSkor": 13691,
+ "oranMacSayisi": 2,
  "gencMacAyiklandi": 0,
  "kalabalikSayisi": 12,
  "modelliLig": 95,
  "modelliTakim": 2022,
- "genelTablo": "13687 mac",
- "bultenSayisi": 9,
+ "genelTablo": "13691 mac",
+ "bultenSayisi": 2,
  "tahminSayisi": 0,
  "elenenSayisi": 12,
  "bulten": [
-  {
-   "macId": "vJxxBPaL",
-   "saat": "05:00",
-   "lig": "Primera Division",
-   "ulke": "Costa Rica",
-   "ev": "Cartagines",
-   "deplasman": "Saprissa",
-   "oran": {
-    "ev": 2.75,
-    "beraberlik": 2.73,
-    "deplasman": 2.62
-   },
-   "marj": 11.16,
-   "basladi": true,
-   "ima": {
-    "ev": 0.32712404699726966,
-    "beraberlik": 0.3295205601620848,
-    "deplasman": 0.3433553928406456
-   }
-  },
-  {
-   "macId": "8pHd4fZ8",
-   "saat": "08:15",
-   "lig": "A-League Women",
-   "ulke": "Australia",
-   "ev": "Central Coast Mariners W",
-   "deplasman": "Melbourne City W",
-   "oran": {
-    "ev": 3.9,
-    "beraberlik": 3.5,
-    "deplasman": 1.75
-   },
-   "marj": 11.36,
-   "basladi": false,
-   "ima": {
-    "ev": 0.23026315789473686,
-    "beraberlik": 0.256578947368421,
-    "deplasman": 0.513157894736842
-   }
-  },
-  {
-   "macId": "d8jjAgpg",
-   "saat": "11:00",
-   "lig": "A-League",
-   "ulke": "Australia",
-   "ev": "Central Coast Mariners",
-   "deplasman": "Melbourne City",
-   "oran": {
-    "ev": 4.7,
-    "beraberlik": 4,
-    "deplasman": 1.62
-   },
-   "marj": 8,
-   "basladi": false,
-   "ima": {
-    "ev": 0.19699641271964494,
-    "beraberlik": 0.2314707849455828,
-    "deplasman": 0.5715328023347723
-   }
-  },
-  {
-   "macId": "UwEsNeSP",
-   "saat": "14:00",
-   "lig": "Taça de Portugal",
-   "ulke": "Portugal",
-   "ev": "Felgueiras",
-   "deplasman": "Estrela",
-   "oran": {
-    "ev": 3.1,
-    "beraberlik": 2.95,
-    "deplasman": 2.2
-   },
-   "marj": 11.61,
-   "basladi": false,
-   "ima": {
-    "ev": 0.289022489423291,
-    "beraberlik": 0.30371854820752614,
-    "deplasman": 0.4072589623691828
-   }
-  },
-  {
-   "macId": "KxMaJRqR",
-   "saat": "15:30",
-   "lig": "Cymru Premier",
-   "ulke": "Wales",
-   "ev": "Airbus",
-   "deplasman": "Connahs Q.",
-   "oran": {
-    "ev": 4.1,
-    "beraberlik": 3.3,
-    "deplasman": 1.72
-   },
-   "marj": 12.83,
-   "basladi": false,
-   "ima": {
-    "ev": 0.21616269327443066,
-    "beraberlik": 0.26856577043186836,
-    "deplasman": 0.5152715362937009
-   }
-  },
-  {
-   "macId": "KIV5cpN7",
-   "saat": "15:30",
-   "lig": "Cymru Premier",
-   "ulke": "Wales",
-   "ev": "Cardiff Metropolitan",
-   "deplasman": "Barry",
-   "oran": {
-    "ev": 1.87,
-    "beraberlik": 3.5,
-    "deplasman": 3.4
-   },
-   "marj": 11.46,
-   "basladi": false,
-   "ima": {
-    "ev": 0.47978067169294036,
-    "beraberlik": 0.25633995887594246,
-    "deplasman": 0.26387936943111723
-   }
-  },
-  {
-   "macId": "nPNiLmFE",
-   "saat": "17:30",
-   "lig": "Cymru Premier",
-   "ulke": "Wales",
-   "ev": "Ammanford",
-   "deplasman": "Trefelin",
-   "oran": {
-    "ev": 2.65,
-    "beraberlik": 3.4,
-    "deplasman": 2.25
-   },
-   "marj": 11.59,
-   "basladi": false,
-   "ima": {
-    "ev": 0.33815891258702624,
-    "beraberlik": 0.26356503481047633,
-    "deplasman": 0.3982760526024975
-   }
-  },
   {
    "macId": "0lNHM5Qi",
    "saat": "18:00",
@@ -169,16 +29,16 @@
    "ev": "Ards",
    "deplasman": "Ballinamallard",
    "oran": {
-    "ev": 1.93,
-    "beraberlik": 3.4,
-    "deplasman": 3.25
+    "ev": 1.98,
+    "beraberlik": 3.3,
+    "deplasman": 3.1
    },
-   "marj": 11.99,
-   "basladi": false,
+   "marj": 13.07,
+   "basladi": true,
    "ima": {
-    "ev": 0.4626431367623354,
-    "beraberlik": 0.2626180158680315,
-    "deplasman": 0.274738847369633
+    "ev": 0.44668587896253603,
+    "beraberlik": 0.2680115273775216,
+    "deplasman": 0.28530259365994237
    }
   },
   {
@@ -189,90 +49,21 @@
    "ev": "Strabane Athletic",
    "deplasman": "Warrenpoint",
    "oran": {
-    "ev": 3.1,
+    "ev": 2.9,
     "beraberlik": 3.4,
-    "deplasman": 1.95
+    "deplasman": 2.05
    },
-   "marj": 12.95,
-   "basladi": false,
+   "marj": 12.68,
+   "basladi": true,
    "ima": {
-    "ev": 0.2855912125780745,
-    "beraberlik": 0.26039198793883267,
-    "deplasman": 0.4540167994830929
+    "ev": 0.30603732162458835,
+    "beraberlik": 0.2610318331503842,
+    "deplasman": 0.43293084522502745
    }
   }
  ],
  "tahminler": [],
  "elenenler": [
-  {
-   "ev": "Leeds",
-   "deplasman": "Everton",
-   "lig": "England Premier League",
-   "tarih": "2027-01-01",
-   "saat": "23:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 17,
-   "n": 21,
-   "yuzde": 81,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Central Coast Mariners",
-   "deplasman": "Melbourne City",
-   "lig": "Australia A League",
-   "tarih": "2026-12-31",
-   "saat": "11:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 14,
-   "n": 26,
-   "yuzde": 54,
-   "oran": 1.62,
-   "macId": "d8jjAgpg",
-   "basabas": 61.7,
-   "fark": -7.9,
-   "esik": 9.8,
-   "neden": "erken-orneklem"
-  },
-  {
-   "ev": "Al Ittifaq Dammam",
-   "deplasman": "Al Feiha",
-   "lig": "Saudi Arabia Premier League",
-   "tarih": "2026-12-31",
-   "saat": "16:10",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 10,
-   "n": 15,
-   "yuzde": 67,
-   "neden": "oran bulunamadi"
-  },
-  {
-   "ev": "Al Kholood",
-   "deplasman": "Al Hazm",
-   "lig": "Saudi Arabia Premier League",
-   "tarih": "2026-12-31",
-   "saat": "18:10",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 10,
-   "n": 16,
-   "yuzde": 63,
-   "neden": "oran bulunamadi"
-  },
   {
    "ev": "Al Ittihad Jeddah",
    "deplasman": "Al Taawon Buraidah",
@@ -284,10 +75,26 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 9,
-   "n": 12,
-   "yuzde": 75,
+   "k": 40,
+   "n": 57,
+   "yuzde": 70,
    "neden": "oran bulunamadi"
+  },
+  {
+   "ev": "Leeds",
+   "deplasman": "Everton",
+   "lig": "England Premier League",
+   "tarih": "2027-01-01",
+   "saat": "23:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 35,
+   "n": 42,
+   "yuzde": 83,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
    "ev": "Norwich",
@@ -300,57 +107,9 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 8,
-   "n": 9,
-   "yuzde": 89,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Middlesbrough",
-   "deplasman": "Preston",
-   "lig": "England Championship",
-   "tarih": "2027-01-01",
-   "saat": "18:00",
-   "etiket": "MS 1",
-   "kural": {
-    "tip": "ms",
-    "secim": "1"
-   },
-   "k": 7,
-   "n": 9,
-   "yuzde": 78,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Watford",
-   "deplasman": "QPR",
-   "lig": "England Championship",
-   "tarih": "2027-01-01",
-   "saat": "18:00",
-   "etiket": "MS X",
-   "kural": {
-    "tip": "ms",
-    "secim": "X"
-   },
-   "k": 5,
-   "n": 5,
-   "yuzde": 100,
-   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
-  },
-  {
-   "ev": "Bristol City",
-   "deplasman": "West Ham",
-   "lig": "England Championship",
-   "tarih": "2027-01-01",
-   "saat": "18:00",
-   "etiket": "MS 2",
-   "kural": {
-    "tip": "ms",
-    "secim": "2"
-   },
-   "k": 5,
-   "n": 6,
-   "yuzde": 83,
+   "k": 17,
+   "n": 20,
+   "yuzde": 85,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -364,9 +123,41 @@
     "tip": "ms",
     "secim": "1"
    },
-   "k": 4,
-   "n": 7,
-   "yuzde": 57,
+   "k": 11,
+   "n": 16,
+   "yuzde": 69,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Middlesbrough",
+   "deplasman": "Preston",
+   "lig": "England Championship",
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 11,
+   "n": 17,
+   "yuzde": 65,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Bristol City",
+   "deplasman": "West Ham",
+   "lig": "England Championship",
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 10,
+   "n": 14,
+   "yuzde": 71,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -380,9 +171,73 @@
     "tip": "ms",
     "secim": "X"
    },
-   "k": 4,
-   "n": 7,
-   "yuzde": 57,
+   "k": 9,
+   "n": 16,
+   "yuzde": 56,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Watford",
+   "deplasman": "QPR",
+   "lig": "England Championship",
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "etiket": "MS X",
+   "kural": {
+    "tip": "ms",
+    "secim": "X"
+   },
+   "k": 8,
+   "n": 10,
+   "yuzde": 80,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Birmingham",
+   "deplasman": "Portsmouth",
+   "lig": "England Championship",
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 7,
+   "n": 12,
+   "yuzde": 58,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Western Sydney Wanderers",
+   "deplasman": "Macarthur FC",
+   "lig": "Australia A League",
+   "tarih": "2027-01-01",
+   "saat": "11:00",
+   "etiket": "MS 2",
+   "kural": {
+    "tip": "ms",
+    "secim": "2"
+   },
+   "k": 6,
+   "n": 10,
+   "yuzde": 60,
+   "neden": "ileri tarihli (oran sayfasinda henuz yok)"
+  },
+  {
+   "ev": "Southampton",
+   "deplasman": "Cardiff",
+   "lig": "England Championship",
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "etiket": "MS 1",
+   "kural": {
+    "tip": "ms",
+    "secim": "1"
+   },
+   "k": 5,
+   "n": 11,
+   "yuzde": 45,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   },
   {
@@ -396,9 +251,9 @@
     "tip": "ms",
     "secim": "2"
    },
-   "k": 4,
-   "n": 6,
-   "yuzde": 67,
+   "k": 5,
+   "n": 8,
+   "yuzde": 63,
    "neden": "ileri tarihli (oran sayfasinda henuz yok)"
   }
  ]
